@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axiom Green Tech</title>
+<meta name="description" content="Axiom Green Tech is an agglomeration technology company turning industrial residue into carbon and iron briquettes for steel furnaces. Built in Chhattisgarh, for the world.">
+<meta property="og:title" content="Axiom Green Tech | Briquettes for steel furnaces">
+<meta property="og:description" content="Carbon and Fe briquettes from coal fines, coke breeze, mill scale and dust. ₹33 to ₹147 lower hot metal cost per tonne at 5% substitution.">
+<link rel="icon" type="image/png" href="mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: a materials supplier that talks like a plant metallurgist. Plain, numeric, sure.
+IDEA: the page behaves like a mill test certificate: measured, stamped, signed.
+PICTURE: a roller press pressing residue fines into briquettes, running in the hero.
+COLOUR and TYPE: from the logo: paper ground, forest ink, logo green, gold accent; Familjen Grotesk.
+LAYOUT: full-bleed colour bands, one screen each, 1240px grid, 8px spacing scale.
+*/
+:root{color-scheme:dark;
+--ink:#1C2B24;--green:#2E6B4A;--gold:#B18F24;--gold-l:#ECD87F;--paper:#F7F7F5;--paper2:#EEEDE6;--black:#1C2B24;--bone:#F7F5F0;
+--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:96px;
+--ease:cubic-bezier(.23,1,.32,1);--r:6px;
+--fg:var(--ink);--sub:#3D4A43;--rule:rgba(28,43,36,.18);--panel:rgba(28,43,36,.06);--acc:var(--gold);--bb:var(--ink);--bf:var(--paper)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--fg);font:400 17px/1.6 'Familjen Grotesk',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold-l);color:var(--ink)}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px;border-radius:2px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-weight:700;line-height:1.06;letter-spacing:-.025em;text-wrap:balance;margin:0;color:var(--fg)}
+h1{font-size:clamp(40px,4.5vw,64px);letter-spacing:-.035em}
+h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:var(--s3);max-width:22ch}
+h3{font-size:20px;letter-spacing:-.01em;margin-bottom:var(--s1);line-height:1.25}
+p{margin:0 0 var(--s2);max-width:62ch}
+.lede{font-size:clamp(18px,1.5vw,20px);color:var(--sub);margin-bottom:var(--s5)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--bone);color:var(--black);padding:10px 16px;border-radius:var(--r);font-weight:700}
+.skip:focus{top:12px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(28,43,36,.1);color:var(--ink)}
+.bar{display:flex;align-items:center;gap:var(--s4);height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.02em}
+.brand img{height:44px;width:auto;display:block}
+nav.main{display:flex;gap:var(--s3);margin-left:auto}
+nav.main a{text-decoration:none;font-size:15.5px;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 10px)/0 1.5px no-repeat;transition:background-size 220ms var(--ease);padding:12px 0;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{background-size:100% 1.5px}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:var(--r);height:44px;padding:0 var(--s2);font:600 15px 'Familjen Grotesk',sans-serif;cursor:pointer}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 var(--s3);border-radius:var(--r);font:600 16px/1 'Familjen Grotesk',sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--bb);transition:transform 160ms var(--ease),background-color 180ms ease,box-shadow 200ms ease}
+.btn.solid{background:var(--bb);color:var(--bf)}
+.btn.line{background:transparent;color:var(--fg);border-color:var(--fg)}
+@media(hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -10px rgba(28,43,36,.45)}.btn.line:hover{background:var(--panel)}}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+.bar .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+section{padding:var(--s6) 0;min-height:min(100svh,960px);display:flex;flex-direction:column;justify-content:center}
+.s-paper{background:var(--paper)}
+.s-paper2{background:var(--paper2)}
+.s-ink,.s-green,footer{--fg:var(--bone);--rule:rgba(247,245,240,.22);--panel:rgba(247,245,240,.08);--acc:var(--gold-l);--bb:var(--gold-l);--bf:var(--ink);color:var(--fg)}
+.s-ink{background:var(--ink);--sub:#C9D2CC}
+.s-green{background:var(--green);--sub:#DCE7E0;--panel:rgba(28,43,36,.22)}
+
+#top{min-height:calc(100svh - 72px);padding:var(--s4) 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:var(--s5);align-items:center}
+.hero h1{margin-bottom:var(--s3)}
+.hero .lede{margin-bottom:var(--s4)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--s5)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);border-top:1.5px solid var(--rule);padding-top:var(--s3);max-width:560px}
+.facts b{display:block;font-size:clamp(28px,2.6vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-bottom:4px}
+.facts span{font-size:15px;color:var(--sub)}
+.press{position:relative;aspect-ratio:560/520;width:100%}
+.press svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pause{position:absolute;right:0;bottom:0;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:transform 160ms var(--ease)}
+.pause:active{transform:scale(.94)}
+.pause svg{position:static;width:16px;height:16px}
+.hero-in>*{animation:rise 700ms var(--ease) both}
+.hero-in>*:nth-child(2){animation-delay:70ms}.hero-in>*:nth-child(3){animation-delay:130ms}.hero-in>*:nth-child(4){animation-delay:200ms}
+.press{animation:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px);filter:blur(3px)}}
+@keyframes pressIn{from{opacity:0;transform:scale(.96)}}
+.roll{transform-box:fill-box;transform-origin:center;animation:spin 3.2s linear infinite}
+.roll.ccw{animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fine{animation:fall 1.1s linear infinite;opacity:0}
+@keyframes fall{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(74px);opacity:0}}
+.briq{animation:ride 4s linear infinite;opacity:0}
+@keyframes ride{0%{transform:translate(0,0);opacity:0}6%{opacity:1}22%{transform:translate(0,96px)}100%{transform:translate(262px,96px);opacity:1}}
+.belt{animation:beltmove .6s linear infinite}
+@keyframes beltmove{to{stroke-dashoffset:-24}}
+.paused *{animation-play-state:paused!important}
+
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3);margin:0 0 var(--s5);padding:0}
+.flow li{list-style:none;padding-top:var(--s3);border-top:2px solid var(--fg);position:relative}
+.flow li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.flow p{font-size:16px;color:var(--sub);margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s5);align-items:start}
+.split p{color:var(--sub)}
+.fails{margin:0;padding:0;display:grid;gap:var(--s3)}
+.fails li{list-style:none;display:grid;grid-template-columns:22px minmax(0,1fr);gap:var(--s2);font-size:16px;color:var(--sub)}
+.fails li b{color:var(--fg);display:block;margin-bottom:2px}
+.fails svg{margin-top:3px}
+
+.sav{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:var(--s5);align-items:center}
+.sav .lede{margin-bottom:var(--s4)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin:0 0 var(--s3);padding-top:var(--s3);border-top:1.5px solid var(--rule)}
+.stats b{display:block;font-size:clamp(24px,2.1vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-bottom:4px}
+.stats span{font-size:14.5px;color:var(--sub)}
+.basis{font-size:14.5px;color:var(--sub);max-width:52ch;margin:0}
+.wf{background:#fff;color:var(--ink);border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s4);box-shadow:0 30px 60px -34px rgba(28,43,36,.35)}
+.wf h3{font-size:17px;margin-bottom:var(--s3);color:var(--black)}
+.wrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5em;align-items:center;gap:12px;padding:7px 0;font-size:15px}
+.wrow .lab{color:#3D4A43}
+.wrow .val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.track{position:relative;height:22px}
+.bar-w{position:absolute;top:0;bottom:0;border-radius:3px;transform-origin:left center;transform:scaleX(0);transition:transform 900ms var(--ease)}
+.wf.on .bar-w{transform:scaleX(1)}
+.b-base{background:var(--ink)}.b-down{background:var(--green)}.b-up{background:var(--gold)}
+.wrow.total{border-top:1.5px solid rgba(28,43,36,.15);margin-top:var(--s1);padding-top:12px}
+.wrow.total .lab,.wrow.total .val{color:var(--black);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s2);font-size:13.5px;color:#3D4A43}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3);margin:0 0 var(--s5);position:relative}
+.rail{position:absolute;left:0;right:0;top:21px;height:2px;background:var(--rule)}
+.pulse{position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:var(--gold-l);box-shadow:0 0 0 5px rgba(236,216,127,.25);animation:travel 3.6s var(--ease) infinite}
+@keyframes travel{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(100% - 10px);opacity:0}}
+.step{position:relative}
+.dot{width:44px;height:44px;border-radius:50%;background:var(--green);border:2px solid var(--gold-l);display:grid;place-items:center;font-weight:700;margin-bottom:var(--s3);position:relative}
+.step p{font-size:15.5px;color:var(--sub);margin:0}
+.layers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3);border-top:1.5px solid var(--rule);padding-top:var(--s3)}
+.layers div{font-size:15px;color:var(--sub)}
+.layers b{display:block;color:var(--fg);font-size:16px;margin-bottom:4px}
+
+.prod{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:var(--s5);align-items:center}
+.briq-art{aspect-ratio:440/380;width:100%;max-width:540px}
+.briq-art svg{width:100%;height:100%}
+.streams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin-bottom:var(--s3)}
+.streams div{font-size:15.5px;color:var(--sub)}
+.streams b{display:block;color:var(--fg)}
+table{width:100%;border-collapse:collapse;font-size:15.5px;margin:0 0 var(--s3)}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font-weight:600;color:var(--sub);font-size:14px}
+td.t{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+td.m{color:var(--sub)}
+.note{font-size:15px;color:var(--sub);margin:0}
+
+.weeks{display:grid;grid-template-columns:1fr 1fr 2fr 1fr;gap:var(--s1);margin:0 0 var(--s5)}
+.wk{background:var(--panel);padding:var(--s2) var(--s2) 20px;border-radius:4px;position:relative;overflow:hidden}
+.wk b{display:block;font-size:14px;color:var(--sub);font-weight:600;margin-bottom:4px}
+.wk span{font-weight:700;font-size:17px;line-height:1.25;display:block}
+.wk.hot{background:var(--gold-l);color:var(--ink)}.wk.hot b{color:#4A4530}
+.wk .fill{position:absolute;left:0;bottom:0;height:4px;background:var(--gold-l);width:0;animation:wkfill 4s var(--ease) infinite}
+.wk.hot .fill{background:var(--ink)}
+.wk:nth-child(2) .fill{animation-delay:.4s}.wk:nth-child(3) .fill{animation-delay:.8s}.wk:nth-child(4) .fill{animation-delay:1.2s}
+@keyframes wkfill{0%{width:0}50%,100%{width:100%}}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s5)}
+.checks{margin:0;padding:0;display:grid;gap:var(--s2)}
+.checks li{list-style:none;display:grid;grid-template-columns:22px minmax(0,1fr);gap:var(--s2);font-size:16px;color:var(--sub)}
+.checks li b{color:var(--fg)}
+.checks svg{margin-top:3px}
+dl.terms{margin:0;display:grid;grid-template-columns:9em minmax(0,1fr)}
+dl.terms dt,dl.terms dd{padding:12px 0;border-bottom:1px solid var(--rule);margin:0;font-size:16px}
+dl.terms dt{color:var(--sub)}
+dl.terms dd{font-weight:600}
+
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin:0 0 var(--s5)}
+.metric{border-top:2px solid var(--acc);padding-top:var(--s3)}
+.metric b{display:block;font-size:clamp(44px,4.8vw,68px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-bottom:var(--s2)}
+.metric p{font-size:16px;color:var(--sub);margin:0}
+.regs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4)}
+.regs p{font-size:16px;color:var(--sub);margin:0}
+
+.co{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--s5);align-items:start}
+.co .lede{margin-bottom:var(--s4)}
+.people{display:grid;margin:var(--s2) 0 var(--s4)}
+.person{padding:var(--s2) 0;border-bottom:1px solid var(--rule)}
+.person:first-child{border-top:1px solid var(--rule)}
+.person b{font-size:19px;display:block}
+.person span{display:block;color:var(--sub);font-size:15.5px}
+.cluster ul{display:flex;flex-wrap:wrap;gap:var(--s1);margin:var(--s2) 0 0;padding:0}
+.cluster li{list-style:none;border:1.5px solid var(--rule);border-radius:40px;padding:7px 16px;font-size:15px}
+.big-line{font-size:clamp(28px,3vw,42px);font-weight:700;line-height:1.12;letter-spacing:-.03em;text-wrap:balance;margin:0;max-width:22ch}
+
+.adv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3)}
+.adv article{border-top:2px solid var(--acc);padding-top:var(--s3)}
+.adv .ph{aspect-ratio:4/5;background:var(--panel);border-radius:4px;margin-bottom:var(--s2);overflow:hidden;display:grid;place-items:center;font-size:44px;font-weight:700;letter-spacing:-.03em;color:var(--sub)}
+.adv .ph img{width:100%;height:100%;object-fit:cover;transition:transform 400ms var(--ease)}
+.adv article:hover .ph img{transform:scale(1.03)}
+.adv h3{margin-bottom:2px}
+.adv .role{font-size:15px;color:var(--sub);display:block;margin-bottom:var(--s1)}
+.adv p{font-size:15.5px;color:var(--sub);margin:0}
+.adv .empty .ph{background:none;border:1.5px dashed var(--rule)}
+#advisors{min-height:0}
+.adv.one{grid-template-columns:minmax(0,1fr)}
+.adv.one article{display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--s4);align-items:start;max-width:920px}
+.adv.one .ph{margin:0;background:var(--ink);color:var(--gold-l);font-size:56px}
+.adv.one h3{font-size:26px}
+.adv.one p{font-size:17px;max-width:60ch}
+@media(max-width:600px){.adv.one article{grid-template-columns:minmax(0,1fr);gap:var(--s3)}.adv.one .ph{aspect-ratio:1/1;max-width:140px;font-size:44px}}
+
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:var(--s5);align-items:start}
+.card-who{border-top:2px solid var(--acc);padding-top:var(--s3)}
+.card-who b{font-size:22px;display:block;margin-bottom:4px}
+.card-who span{color:var(--sub);display:block}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3) var(--s3)}
+.f{display:grid;gap:var(--s1)}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600;color:var(--sub)}
+input,select,textarea{font:16px 'Familjen Grotesk',sans-serif;color:var(--bone);background:#24362D;border:1.5px solid #3B4E44;border-radius:var(--r);min-height:50px;padding:10px 14px;width:100%;transition:border-color 160ms ease}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bone)}
+input[aria-invalid=true]{border-color:#E08A6E}
+.err{font-size:13.5px;color:#F2A88F}
+.err:empty{display:none}
+.ok{grid-column:1/-1;background:var(--green);border-radius:8px;padding:var(--s3);display:none}
+.ok.show{display:block;animation:rise 400ms var(--ease) both}
+.ok pre{white-space:pre-wrap;font:14px/1.5 'Familjen Grotesk',sans-serif;background:rgba(26,25,24,.3);padding:var(--s2);border-radius:6px;margin:12px 0}
+footer{background:var(--ink);border-top:1px solid rgba(247,245,240,.12);padding:var(--s4) 0;font-size:14px;--sub:#C9D2CC}
+footer img{height:40px;width:auto;display:block}
+footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);justify-content:space-between;align-items:center}
+footer span{color:var(--sub)}
+
+
+
+.loop{position:relative;width:100%;aspect-ratio:600/400;animation:pressIn 1100ms var(--ease) 150ms both}
+.loop>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.flowline{animation:beltmove 1.2s linear infinite}
+#top .pause,#process .pause{border-color:var(--bone);background:transparent;color:var(--bone)}
+#top .hero h1{font-size:clamp(40px,4.6vw,66px)}
+#top{position:relative;overflow:hidden}
+#top::before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;background:radial-gradient(closest-side,rgba(201,162,58,.16),transparent);pointer-events:none}
+.proc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:var(--s5);align-items:center;margin-bottom:var(--s4)}
+.proc-top .lede{margin-bottom:0}
+#process .press{color:var(--bone);max-width:440px;justify-self:end}
+#problem h2{font-size:clamp(40px,5.6vw,84px);max-width:14ch;letter-spacing:-.04em;line-height:1}
+
+/* calculator */
+#calculator{min-height:0}
+.calc{display:grid;grid-template-columns:340px minmax(0,1fr);gap:var(--s4);align-items:start}
+form.cin{display:block}
+.cin{background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s3);position:sticky;top:96px}
+.cin h3{font-size:15px;margin:var(--s3) 0 var(--s2);padding-top:var(--s2);border-top:1px solid var(--rule)}
+.cin h3:first-child{margin-top:0;padding-top:0;border-top:0}
+.cf{display:grid;grid-template-columns:minmax(0,1fr) 122px;gap:10px;align-items:center;margin-bottom:10px}
+.cf label{font-size:14px;color:var(--fg);font-weight:500;line-height:1.3}
+.cf label small{display:block;font-size:12.5px;color:var(--sub);font-weight:400}
+.ci{position:relative}
+.ci input,.ci select{width:100%;min-height:42px;padding:8px 44px 8px 10px;border:1.5px solid rgba(28,43,36,.18);border-radius:var(--r);background:var(--paper);color:var(--ink);font:500 15px 'Familjen Grotesk',sans-serif;font-variant-numeric:tabular-nums;text-align:right;transition:border-color 160ms ease}
+.ci select{padding-right:8px;text-align:left;font-size:13.5px}
+.ci input:focus,.ci select:focus{outline:none;border-color:var(--green)}
+.ci span{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--sub);pointer-events:none}
+.range{width:100%;accent-color:var(--green);margin:0 0 12px;height:28px}
+.cin details summary{cursor:pointer;font-weight:600;font-size:15px;margin:var(--s3) 0 var(--s2);padding-top:var(--s2);border-top:1px solid var(--rule);list-style-position:outside}
+.cbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s2)}
+.cbtn{min-height:44px;padding:0 16px;border-radius:var(--r);border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 14px 'Familjen Grotesk',sans-serif;cursor:pointer;transition:transform 160ms var(--ease),background-color 160ms ease}
+.cbtn:hover{background:var(--panel)}.cbtn:active{transform:scale(.97)}
+.cmsg{font-size:13px;color:var(--green);min-height:18px;margin-top:6px}
+.cout{display:grid;gap:var(--s3)}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}
+.kpi{background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s3);border-top:3px solid var(--green)}
+.kpi.k2{border-top-color:var(--gold)}.kpi.k3{border-top-color:var(--ink)}
+.kpi .l{font-size:14px;color:var(--sub);font-weight:500}
+.kpi .v{font-size:clamp(28px,2.6vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:8px 0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .v small{font-size:14px;font-weight:500;color:var(--sub);letter-spacing:0;margin-left:4px}
+.kpi .s{font-size:13.5px;color:var(--sub)}
+.kpi .s b{color:var(--fg);font-weight:600}
+.mn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px}
+.mn>div{padding:var(--s2) var(--s3);border-left:1px solid rgba(28,43,36,.08)}
+.mn>div:first-child{border-left:0}
+.mn .l{font-size:13px;color:var(--sub)}
+.mn .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cp{background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s3)}
+.cp h3{font-size:16px;margin-bottom:var(--s2)}
+.cp2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s3)}
+.br{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.8em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.br .t{position:relative;height:16px;background:var(--paper);border-radius:3px}
+.br .t i{position:absolute;top:0;height:100%;border-radius:3px}
+.br .t em{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:rgba(28,43,36,.35)}
+.br .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.br.tot{border-top:1px solid var(--rule);margin-top:4px;padding-top:9px;font-weight:700}
+.pos{color:var(--green)}.neg{color:#A3412A}
+.hint{font-size:13px;color:var(--sub);margin:var(--s1) 0 0}
+.chart{position:relative;height:260px}
+.chart svg{position:absolute;inset:0;width:100%;height:100%}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bone);border-radius:6px;padding:8px 10px;font-size:13px;display:none;white-space:nowrap;z-index:3;box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+.cmore{display:grid;gap:var(--s2)}
+.cmore details{background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s2) var(--s3)}
+.cmore summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
+.cmore table{font-size:14px;margin:var(--s2) 0 0}
+.cmore td,.cmore th{border-bottom:1px solid rgba(28,43,36,.1);padding:7px 10px 7px 0}
+.cmore td.r,.cmore th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sens{overflow-x:auto}
+.sens table{min-width:620px}
+.ccta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s3);background:var(--ink);color:var(--bone);border-radius:10px;padding:var(--s3);--bb:var(--gold-l);--bf:var(--ink);--fg:var(--bone)}
+.ccta p{margin:0;flex:1 1 280px;color:#C9D2CC}
+.ccta b{color:var(--bone);display:block;font-size:17px}
+@media(max-width:1080px){.calc{grid-template-columns:minmax(0,1fr)}.cin{position:static}}
+@media(min-width:700px) and (max-width:1080px){.cin{columns:2;column-gap:var(--s4)}.cin h3,.cf,.range,.cin details,.cbtns,.cmsg{break-inside:avoid}.cin h3{break-after:avoid}}
+@media(max-width:860px){.kp{grid-template-columns:minmax(0,1fr)}.mn{grid-template-columns:minmax(0,1fr)}.mn>div{border-left:0}.mn>div+div{border-top:1px solid rgba(28,43,36,.08)}.cp2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cf{grid-template-columns:minmax(0,1fr) 116px}.br{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4.8em;font-size:13px}.ccta .btn{width:100%}}
+
+@media(max-width:1080px){
+ nav.main{display:none}
+ .menu-btn{display:inline-flex;align-items:center}
+ .bar>.btn{display:none}
+ nav.main.open{display:flex;position:fixed;inset:72px 0 0 0;background:var(--paper);flex-direction:column;padding:var(--s4) max(5vw,20px);gap:0;z-index:49}
+ nav.main.open a{font-size:26px;font-weight:700;padding:14px 0;border-bottom:1px solid var(--rule);background:none}
+ .steps,.layers{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .rail{display:none}
+ .adv{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+ :root{--s5:48px;--s6:72px}
+ .proc-top{grid-template-columns:minmax(0,1fr)}
+ #process .press{justify-self:center;width:100%;max-width:380px}
+ .loop{max-width:560px;margin:0 auto}
+ section{min-height:0}
+ .hero,.sav,.prod,.co,.ct,.split,.tgrid{grid-template-columns:minmax(0,1fr)}
+ .press{max-width:480px;margin:0 auto;width:100%}
+ .flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s4)}
+ .metrics,.regs{grid-template-columns:minmax(0,1fr)}
+ .briq-art{max-width:360px;margin:0 auto}
+}
+@media(max-width:600px){
+ :root{--s4:32px;--s5:40px;--s6:64px}
+ body{font-size:16px}
+ .facts,.stats{grid-template-columns:minmax(0,1fr)}
+ .ctas .btn{width:100%}
+ .steps,.layers,.streams,.flow{grid-template-columns:minmax(0,1fr)}
+ .weeks{grid-template-columns:1fr 1fr}
+ .wk:nth-child(3){grid-column:1/-1}
+ form{grid-template-columns:minmax(0,1fr)}
+ .wf{padding:var(--s3)}
+ .wrow{grid-template-columns:6.5em minmax(0,1fr) 4.4em;font-size:14px;gap:8px}
+ dl.terms{grid-template-columns:7.5em minmax(0,1fr)}
+ table{font-size:14px}
+ form .btn{width:100%}
+ .adv{grid-template-columns:minmax(0,1fr)}
+ .adv .ph{aspect-ratio:16/10}
+}
+@media(max-width:400px){#product table{font-size:13px}#product td.t{white-space:normal}#product th,#product td{padding-right:8px}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition-duration:1ms!important}
+ .fine,.briq{opacity:1}
+ .bar-w{transform:scaleX(1)}
+ .wk .fill{width:100%}
+ .pulse,.pause{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><img src="logo.png" alt="Axiom Green Tech" width="260" height="64"></a>
+  <nav class="main" id="nav" aria-label="Main">
+   <a href="#savings">Savings</a>
+   <a href="#calculator">Calculator</a>
+   <a href="#process">Process</a>
+   <a href="#product">Product</a>
+   <a href="#trial">Trial</a>
+   <a href="#company">Company</a>
+   <a href="#advisors" id="advNav" hidden>Advisors</a>
+  </nav>
+  <a class="btn solid" href="#contact">Request a plant trial</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+ </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="top" class="s-ink">
+ <div class="wrap hero">
+  <div class="hero-in">
+   <h1>Carbon and iron briquettes for steel furnaces, made from industrial residue.</h1>
+   <p class="lede">We are an agglomeration technology company. We turn coal fines, coke breeze, mill scale and flue dust into briquettes your blast furnace or DRI kiln can charge. Same furnace. Same process. Lower cost per tonne.</p>
+   <div class="ctas">
+    <a class="btn solid" href="#contact">Request a plant trial</a>
+    <a class="btn line" href="#product">View the specification</a>
+   </div>
+   <div class="facts">
+    <div><b class="num">₹33–147 / t</b><span>lower hot metal cost at 5% substitution</span></div>
+    <div><b>Zero capex</b><span>five-week trial run at our cost</span></div>
+   </div>
+  </div>
+
+  <div class="loop" id="loop">
+   <svg viewBox="0 0 600 400" role="img" aria-labelledby="loopT" id="loopSvg">
+    <title id="loopT">Plant residue flows through Axiom formulation and returns to the furnace as briquettes, in a closed loop</title>
+    <defs>
+     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A07D25"/><stop offset=".25" stop-color="#F2DC8A"/><stop offset=".5" stop-color="#C9A23A"/><stop offset=".75" stop-color="#F2DC8A"/><stop offset="1" stop-color="#A07D25"/></linearGradient>
+     <path id="inf" d="M300.0,190.0 L296.6,184.0 L293.1,178.0 L289.7,172.0 L286.2,166.0 L282.8,160.1 L279.3,154.1 L275.7,148.2 L272.2,142.3 L268.6,136.5 L264.9,130.7 L261.2,124.9 L257.5,119.2 L253.7,113.6 L249.8,108.0 L245.9,102.5 L241.9,97.1 L237.8,91.8 L233.7,86.6 L229.5,81.5 L225.1,76.6 L220.7,71.7 L216.2,67.0 L211.6,62.5 L206.9,58.2 L202.1,54.1 L197.2,50.2 L192.2,46.5 L187.1,43.1 L181.8,40.0 L176.5,37.2 L171.1,34.7 L165.5,32.5 L159.9,30.7 L154.2,29.4 L148.3,28.4 L142.5,28.0 L136.5,28.0 L130.5,28.5 L124.5,29.5 L118.5,31.2 L112.5,33.4 L106.4,36.2 L100.5,39.7 L94.6,43.8 L88.9,48.6 L83.2,54.1 L77.8,60.2 L72.5,67.0 L67.5,74.5 L62.8,82.6 L58.4,91.3 L54.3,100.6 L50.7,110.5 L47.4,120.9 L44.6,131.7 L42.3,142.9 L40.4,154.4 L39.1,166.1 L38.3,178.0 L38.0,190.0 L38.3,202.0 L39.1,213.9 L40.4,225.6 L42.3,237.1 L44.6,248.3 L47.4,259.1 L50.7,269.5 L54.3,279.4 L58.4,288.7 L62.8,297.4 L67.5,305.5 L72.5,313.0 L77.8,319.8 L83.2,325.9 L88.9,331.4 L94.6,336.2 L100.5,340.3 L106.4,343.8 L112.5,346.6 L118.5,348.8 L124.5,350.5 L130.5,351.5 L136.5,352.0 L142.5,352.0 L148.3,351.6 L154.2,350.6 L159.9,349.3 L165.5,347.5 L171.1,345.3 L176.5,342.8 L181.8,340.0 L187.1,336.9 L192.2,333.5 L197.2,329.8 L202.1,325.9 L206.9,321.8 L211.6,317.5 L216.2,313.0 L220.7,308.3 L225.1,303.4 L229.5,298.5 L233.7,293.4 L237.8,288.2 L241.9,282.9 L245.9,277.5 L249.8,272.0 L253.7,266.4 L257.5,260.8 L261.2,255.1 L264.9,249.3 L268.6,243.5 L272.2,237.7 L275.7,231.8 L279.3,225.9 L282.8,219.9 L286.2,214.0 L289.7,208.0 L293.1,202.0 L296.6,196.0 L300.0,190.0 L303.4,184.0 L306.9,178.0 L310.3,172.0 L313.8,166.0 L317.2,160.1 L320.7,154.1 L324.3,148.2 L327.8,142.3 L331.4,136.5 L335.1,130.7 L338.8,124.9 L342.5,119.2 L346.3,113.6 L350.2,108.0 L354.1,102.5 L358.1,97.1 L362.2,91.8 L366.3,86.6 L370.5,81.5 L374.9,76.6 L379.3,71.7 L383.8,67.0 L388.4,62.5 L393.1,58.2 L397.9,54.1 L402.8,50.2 L407.8,46.5 L412.9,43.1 L418.2,40.0 L423.5,37.2 L428.9,34.7 L434.5,32.5 L440.1,30.7 L445.8,29.4 L451.7,28.4 L457.5,28.0 L463.5,28.0 L469.5,28.5 L475.5,29.5 L481.5,31.2 L487.5,33.4 L493.6,36.2 L499.5,39.7 L505.4,43.8 L511.1,48.6 L516.8,54.1 L522.2,60.2 L527.5,67.0 L532.5,74.5 L537.2,82.6 L541.6,91.3 L545.7,100.6 L549.3,110.5 L552.6,120.9 L555.4,131.7 L557.7,142.9 L559.6,154.4 L560.9,166.1 L561.7,178.0 L562.0,190.0 L561.7,202.0 L560.9,213.9 L559.6,225.6 L557.7,237.1 L555.4,248.3 L552.6,259.1 L549.3,269.5 L545.7,279.4 L541.6,288.7 L537.2,297.4 L532.5,305.5 L527.5,313.0 L522.2,319.8 L516.8,325.9 L511.1,331.4 L505.4,336.2 L499.5,340.3 L493.6,343.8 L487.5,346.6 L481.5,348.8 L475.5,350.5 L469.5,351.5 L463.5,352.0 L457.5,352.0 L451.7,351.6 L445.8,350.6 L440.1,349.3 L434.5,347.5 L428.9,345.3 L423.5,342.8 L418.2,340.0 L412.9,336.9 L407.8,333.5 L402.8,329.8 L397.9,325.9 L393.1,321.8 L388.4,317.5 L383.8,313.0 L379.3,308.3 L374.9,303.4 L370.5,298.5 L366.3,293.4 L362.2,288.2 L358.1,282.9 L354.1,277.5 L350.2,272.0 L346.3,266.4 L342.5,260.8 L338.8,255.1 L335.1,249.3 L331.4,243.5 L327.8,237.7 L324.3,231.8 L320.7,225.9 L317.2,219.9 L313.8,214.0 L310.3,208.0 L306.9,202.0 L303.4,196.0 L300.0,190.0Z"/>
+    </defs>
+    <use href="#inf" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="30" transform="translate(0 10)"/>
+    <use href="#inf" fill="none" stroke="url(#gold)" stroke-width="22" stroke-linejoin="round"/>
+    <use href="#inf" fill="none" stroke="#1C2B24" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 14" class="flowline"/>
+    <g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="0.00s" repeatCount="indefinite"/><animateMotion dur="9s" begin="0.00s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-0.64s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-0.64s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-0.64s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-0.64s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-1.29s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-1.29s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-1.29s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-1.29s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-1.93s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-1.93s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-1.93s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-1.93s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-2.57s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-2.57s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-2.57s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-2.57s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-3.21s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-3.21s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-3.21s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-3.21s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-3.86s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-3.86s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-3.86s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-3.86s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-4.50s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-4.50s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-4.50s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-4.50s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-5.14s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-5.14s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-5.14s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-5.14s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-5.79s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-5.79s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-5.79s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-5.79s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-6.43s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-6.43s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-6.43s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-6.43s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-7.07s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-7.07s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-7.07s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-7.07s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-7.71s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-7.71s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-7.71s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-7.71s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g><g><circle r="4.5" fill="#1C2B24" stroke="#ECD87F" stroke-width="0"><animate attributeName="r" values="3.5;3.5;8.5;8.5" keyTimes="0;.5;.52;1" dur="9s" begin="-8.36s" repeatCount="indefinite"/><animate attributeName="fill" values="#1C2B24;#1C2B24;#2A2622;#2A2622" keyTimes="0;.5;.52;1" dur="9s" begin="-8.36s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="0;0;2;2" keyTimes="0;.5;.52;1" dur="9s" begin="-8.36s" repeatCount="indefinite"/><animateMotion dur="9s" begin="-8.36s" repeatCount="indefinite"><mpath href="#inf"/></animateMotion></circle></g>
+    <circle cx="300" cy="190" r="11" fill="#1C2B24" stroke="#F2DC8A" stroke-width="3"/>
+    <g font-family="'Familjen Grotesk',sans-serif" text-anchor="middle">
+     <text x="134" y="187" font-size="22" font-weight="700" fill="#F7F5F0">Plant residue</text>
+     <text x="134" y="211" font-size="15" fill="#C9D2CC">fines, breeze, scale</text>
+     <text x="466" y="187" font-size="22" font-weight="700" fill="#F7F5F0">Furnace feed</text>
+     <text x="466" y="211" font-size="15" fill="#C9D2CC">Fe and carbon briquettes</text>
+     <line x1="300" y1="203" x2="300" y2="368" stroke="#ECD87F" stroke-width="1.2" stroke-dasharray="3 5"/><text x="300" y="392" font-size="16" font-weight="600" fill="#ECD87F">Axiom formulation</text>
+    </g>
+   </svg>
+   <button class="pause" id="loopPause" aria-label="Pause animation" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg></button>
+  </div>
+ </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem" class="s-paper">
+ <div class="wrap">
+  <h2>Your plant pays for its residue twice.</h2>
+  <p class="lede">Fines, breeze, scale and dust leave as waste. Then the plant buys virgin coal, coke and flux to replace the carbon and iron it just threw out.</p>
+  <ol class="flow">
+   <li><h3>Generated</h3><p>Coal fines, coke breeze, char, mill scale, flue dust and sludge build up at every unit.</p></li>
+   <li><h3>Classed as waste</h3><p>No characterisation, no application spec, no standard to buy against.</p></li>
+   <li><h3>Dumped or sold as scrap</h3><p>It occupies land, risks leaching and carries disposal fees.</p></li>
+   <li><h3>Bought back as coal</h3><p>The same carbon and iron units return as purchased coke, coal and ore.</p></li>
+  </ol>
+  <div class="split">
+   <div>
+    <h3>The press is not the problem. The recipe is.</h3>
+    <p>Most briquette vendors sell a press and one binder ratio. Residue chemistry changes from plant to plant. The recipe does not. That is why furnace operators refuse briquettes, and why Axiom starts in the lab instead of on the shop floor.</p>
+   </div>
+   <ul class="fails">
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Cold strength only</b>Few suppliers test thermal shock or reduction behaviour before charging.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Ash and sulphur found in the furnace</b>Unwanted chemistry shows up in the hot metal, not in the lab.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Monsoon breakage</b>Water uptake in storage and fines in transport erase the value.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Binder chosen by habit</b>Binder can be a third of production cost, and nobody tunes it against strength.</div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- SAVINGS -->
+<section id="savings" class="s-paper2">
+ <div class="wrap sav">
+  <div>
+   <h2>₹1.7 to 7.4 crore a year back on a 2,000 t/day plant.</h2>
+   <p class="lede">At 5% substitution, 76 kg of briquettes per tonne of hot metal displace lump ore, nut coke, injected coal and coke. The displaced materials are worth more than the briquettes that replace them. How much you keep depends on the briquette price.</p>
+   <div class="stats">
+    <div><b class="num">₹33–147 / t</b><span>lower hot metal cost</span></div>
+    <div><b class="num">₹2,500–4,000 / t</b><span>briquette price range modelled</span></div>
+   </div>
+   <p class="basis">Basis: 2,000 t/day hot metal plant at 5% briquette substitution, from Axiom's partner profitability model. The top of the range is a ₹2,500/t briquette price, the bottom ₹4,000/t. The bridge shows one case inside it. These are estimates until your own trial confirms them. <a href="#calculator">Run your own numbers in the calculator</a>.</p>
+  </div>
+  <div class="wf" id="wf" role="figure" aria-label="Hot metal cost bridge from 17,690 to 17,581 rupees per tonne">
+   <h3>One case: cost bridge, ₹ per tonne of hot metal</h3>
+   <div id="wfRows"></div>
+   <div class="legend"><span><i style="background:#1C2B24"></i>Cost level</span><span><i style="background:#2E6B4A"></i>Saving</span><span><i style="background:#B18F24"></i>Added cost</span></div>
+  </div>
+ </div>
+</section>
+
+
+<!-- CALCULATOR -->
+<section id="calculator" class="s-paper">
+ <div class="wrap">
+  <h2>Run the numbers for your blast furnace.</h2>
+  <p class="lede">Enter your burden, grades and prices. The model holds iron input constant and shows what charging briquettes does to your coke rate, burden cost and output.</p>
+  <div class="calc">
+   <form class="cin" id="cForm" onsubmit="return false" aria-label="Calculator inputs">
+    <h3>Your current burden</h3>
+    <div class="cf"><label for="c-coke">Coke rate</label><div class="ci"><input id="c-coke" type="number" value="450" step="1" inputmode="decimal"><span>kg/tHM</span></div></div>
+    <div class="cf"><label for="c-cC">Fixed carbon in coke</label><div class="ci"><input id="c-cC" type="number" value="86" step="0.1" inputmode="decimal"><span>%</span></div></div>
+    <div class="cf"><label for="c-ore">Iron ore in burden<small>total ferrous charge</small></label><div class="ci"><input id="c-ore" type="number" value="1580" step="1" inputmode="decimal"><span>kg/tHM</span></div></div>
+    <div class="cf"><label for="c-feO">Fe in iron ore</label><div class="ci"><input id="c-feO" type="number" value="63" step="0.1" inputmode="decimal"><span>%</span></div></div>
+    <h3>Briquette</h3>
+    <div class="cf"><label for="c-b">Share of ferrous burden</label><div class="ci"><input id="c-b" type="number" value="5" step="0.5" min="0" max="30" inputmode="decimal"><span>%</span></div></div>
+    <input class="range" id="c-bS" type="range" min="0" max="20" step="0.5" value="5" aria-label="Briquette share of ferrous burden">
+    <div class="cf"><label for="c-cB">Carbon in briquette</label><div class="ci"><input id="c-cB" type="number" value="15" step="0.1" inputmode="decimal"><span>%</span></div></div>
+    <div class="cf"><label for="c-feB">Total Fe in briquette</label><div class="ci"><input id="c-feB" type="number" value="52" step="0.1" inputmode="decimal"><span>%</span></div></div>
+    <h3>Prices delivered at the furnace</h3>
+    <div class="cf"><label for="c-pC">Coke</label><div class="ci"><input id="c-pC" type="number" value="38000" step="100" inputmode="decimal"><span>₹/t</span></div></div>
+    <div class="cf"><label for="c-pO">Iron ore</label><div class="ci"><input id="c-pO" type="number" value="6500" step="50" inputmode="decimal"><span>₹/t</span></div></div>
+    <div class="cf"><label for="c-pB">Briquette<small>incl. binder and processing</small></label><div class="ci"><input id="c-pB" type="number" value="3500" step="50" inputmode="decimal"><span>₹/t</span></div></div>
+    <details>
+     <summary>Plant and technical assumptions</summary>
+     <div class="cf"><label for="c-prod">Hot metal output</label><div class="ci"><input id="c-prod" type="number" value="8000" step="100" inputmode="decimal"><span>tHM/d</span></div></div>
+     <div class="cf"><label for="c-days">Operating days</label><div class="ci"><input id="c-days" type="number" value="350" step="1" inputmode="decimal"><span>d/yr</span></div></div>
+     <div class="cf"><label for="c-mar">Margin on extra hot metal</label><div class="ci"><input id="c-mar" type="number" value="6000" step="100" inputmode="decimal"><span>₹/t</span></div></div>
+     <div class="cf"><label for="c-eta">Briquette carbon utilisation<small>share that replaces coke carbon</small></label><div class="ci"><input id="c-eta" type="number" value="85" step="1" inputmode="decimal"><span>%</span></div></div>
+     <div class="cf"><label for="c-rB">Iron oxide form, briquette</label><div class="ci"><select id="c-rB"><option value="0.43">Hematite-rich (Fe₂O₃)</option><option value="0.38">Magnetite (Fe₃O₄)</option><option value="0.30" selected>Mill scale / mixed FeO</option><option value="0.20">Partly metallised dust</option></select></div></div>
+     <div class="cf"><label for="c-rO">Iron oxide form, ore</label><div class="ci"><select id="c-rO"><option value="0.43" selected>Hematite (Fe₂O₃)</option><option value="0.38">Magnetite (Fe₃O₄)</option></select></div></div>
+     <div class="cf"><label for="c-kO">Coke per kg oxygen removed</label><div class="ci"><input id="c-kO" type="number" value="0.35" step="0.01" inputmode="decimal"><span>kg/kg</span></div></div>
+     <div class="cf"><label for="c-kS">Coke per kg extra gangue</label><div class="ci"><input id="c-kS" type="number" value="0.15" step="0.01" inputmode="decimal"><span>kg/kg</span></div></div>
+     <div class="cf"><label for="c-pen">Permeability penalty<small>output loss per 1% briquette</small></label><div class="ci"><input id="c-pen" type="number" value="0.15" step="0.01" inputmode="decimal"><span>%/%</span></div></div>
+    </details>
+    <div class="cbtns"><button type="button" class="cbtn" id="c-reset">Reset defaults</button><button type="button" class="cbtn" id="c-copy">Copy results</button></div>
+    <div class="cmsg" id="c-msg" role="status" aria-live="polite"></div>
+   </form>
+
+   <div class="cout">
+    <div class="kp">
+     <div class="kpi"><div class="l">Burden cost saving</div><div class="v" id="k-save">–</div><div class="s" id="k-saveS"></div></div>
+     <div class="kpi k2"><div class="l">Productivity change</div><div class="v" id="k-prod">–</div><div class="s" id="k-prodS"></div></div>
+     <div class="kpi k3"><div class="l">Coke cut per 1% briquette</div><div class="v" id="k-fuel">–</div><div class="s" id="k-fuelS"></div></div>
+    </div>
+    <div class="mn">
+     <div><div class="l">New coke rate</div><div class="v" id="m-coke">–</div></div>
+     <div><div class="l">Briquette used</div><div class="v" id="m-briq">–</div></div>
+     <div><div class="l">Annual benefit</div><div class="v" id="m-ann">–</div></div>
+    </div>
+    <div class="cp2">
+     <div class="cp"><h3>Coke-rate bridge, kg/tHM</h3><div id="c-wfk"></div><p class="hint">Right of centre saves coke. Left of centre adds coke.</p></div>
+     <div class="cp"><h3>Cost bridge, ₹/tHM</h3><div id="c-wfc"></div><p class="hint">Right of centre is a saving. Left of centre is added cost.</p></div>
+    </div>
+    <div class="cp"><h3>Saving by briquette share, ₹/tHM</h3><div class="chart" id="c-chart"><svg id="c-svg" role="img" aria-label="Cost saving at briquette shares from 1 to 15 percent"></svg><div class="tip" id="c-tip"></div></div></div>
+    <div class="cmore">
+     <details><summary>Burden and mass balance, base against briquette case</summary><div class="sens"><table id="c-mb"></table></div></details>
+    </div>
+    <div class="ccta"><p><b>These are screening estimates.</b>A five-week trial at your plant turns them into measured numbers.</p><a class="btn solid" href="#contact" id="c-send">Send results with a trial request</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="s-green">
+ <div class="wrap">
+  <div class="proc-top">
+   <div>
+    <h2>From a residue sample to a recipe your furnace accepts.</h2>
+    <p class="lede">Every briquette starts as a sample from your plant. We work out what it can carry, then build the recipe around your furnace. The roller press comes last, once the recipe is proven.</p>
+   </div>
+   <div class="press" id="press">
+   <svg viewBox="0 0 560 520" role="img" aria-labelledby="pressT">
+    <title id="pressT">A roller press compacting residue fines into briquettes that ride out on a conveyor</title>
+    <defs>
+     <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2724"/><stop offset="1" stop-color="#131211"/></linearGradient>
+     <linearGradient id="rollG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A4440"/><stop offset="1" stop-color="#1C1A18"/></linearGradient>
+     <linearGradient id="bq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3532"/><stop offset=".55" stop-color="#1D1A18"/><stop offset="1" stop-color="#0E0D0C"/></linearGradient>
+     <g id="brq"><rect x="-19" y="-12" width="38" height="24" rx="12" fill="url(#bq)"/><rect x="-13" y="-8" width="20" height="5" rx="2.5" fill="#6B625C" opacity=".55"/><rect x="-19" y="-12" width="38" height="24" rx="12" fill="none" stroke="#B18F24" stroke-opacity=".6"/></g>
+    </defs>
+    <!-- ground shadow -->
+    <ellipse cx="300" cy="470" rx="250" ry="18" fill="#1C2B24" opacity=".08"/>
+    <!-- hopper -->
+    <path d="M178 40h204l-52 92h-100z" fill="url(#steel)"/>
+    <path d="M178 40h204" stroke="#6B625C" stroke-width="3"/>
+    <path d="M196 52h168l-8 14H204z" fill="#2E6B4A"/>
+    <rect x="248" y="132" width="64" height="20" fill="#1C1A18"/>
+    <!-- falling fines -->
+    <g fill="#B9AFA8">
+     <circle class="fine" cx="262" cy="156" r="3" style="animation-delay:0s"/>
+     <circle class="fine" cx="276" cy="152" r="2.4" style="animation-delay:.25s"/>
+     <circle class="fine" cx="289" cy="158" r="3.2" style="animation-delay:.5s"/>
+     <circle class="fine" cx="300" cy="153" r="2.2" style="animation-delay:.75s"/>
+     <circle class="fine" cx="270" cy="150" r="2" style="animation-delay:.9s"/>
+     <circle class="fine" cx="294" cy="150" r="2.6" style="animation-delay:.15s"/>
+    </g>
+    <!-- press frame -->
+    <rect x="140" y="196" width="280" height="132" rx="10" fill="url(#steel)"/>
+    <rect x="140" y="196" width="280" height="132" rx="10" fill="none" stroke="#6B625C" stroke-opacity=".5"/>
+    <rect x="160" y="208" width="10" height="108" rx="3" fill="#0C0B0A"/>
+    <rect x="390" y="208" width="10" height="108" rx="3" fill="#0C0B0A"/>
+    <!-- rollers -->
+    <g class="roll">
+     <circle cx="231" cy="262" r="50" fill="url(#rollG)"/>
+     <g fill="#0E0D0C">
+      <rect x="225" y="214" width="12" height="9" rx="4"/><rect x="225" y="301" width="12" height="9" rx="4"/>
+      <rect x="183" y="257" width="9" height="12" rx="4"/><rect x="270" y="257" width="9" height="12" rx="4"/>
+      <rect x="194" y="226" width="11" height="9" rx="4" transform="rotate(-45 199 230)"/><rect x="257" y="289" width="11" height="9" rx="4" transform="rotate(-45 262 293)"/>
+      <rect x="194" y="289" width="11" height="9" rx="4" transform="rotate(45 199 293)"/><rect x="257" y="226" width="11" height="9" rx="4" transform="rotate(45 262 230)"/>
+     </g>
+     <circle cx="231" cy="262" r="14" fill="#B18F24"/><circle cx="231" cy="262" r="5" fill="#ECD87F"/>
+    </g>
+    <g class="roll ccw">
+     <circle cx="329" cy="262" r="50" fill="url(#rollG)"/>
+     <g fill="#0E0D0C">
+      <rect x="323" y="214" width="12" height="9" rx="4"/><rect x="323" y="301" width="12" height="9" rx="4"/>
+      <rect x="281" y="257" width="9" height="12" rx="4"/><rect x="368" y="257" width="9" height="12" rx="4"/>
+      <rect x="292" y="226" width="11" height="9" rx="4" transform="rotate(-45 297 230)"/><rect x="355" y="289" width="11" height="9" rx="4" transform="rotate(-45 360 293)"/>
+      <rect x="292" y="289" width="11" height="9" rx="4" transform="rotate(45 297 293)"/><rect x="355" y="226" width="11" height="9" rx="4" transform="rotate(45 360 230)"/>
+     </g>
+     <circle cx="329" cy="262" r="14" fill="#2E6B4A"/><circle cx="329" cy="262" r="5" fill="#ECD87F"/>
+    </g>
+    <!-- conveyor -->
+    <rect x="160" y="414" width="400" height="18" rx="9" fill="#131211"/>
+    <line x1="170" y1="414" x2="552" y2="414" stroke="#6B625C" stroke-width="3" stroke-dasharray="12 12" class="belt"/>
+    <g fill="#2B2724"><circle cx="178" cy="423" r="6"/><circle cx="300" cy="423" r="6"/><circle cx="420" cy="423" r="6"/><circle cx="542" cy="423" r="6"/></g>
+    <rect x="200" y="432" width="10" height="34" fill="#131211"/><rect x="510" y="432" width="10" height="34" fill="#131211"/>
+    <!-- briquettes -->
+    <g>
+     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:0s"/>
+     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-.8s"/>
+     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-1.6s"/>
+     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-2.4s"/>
+     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-3.2s"/>
+    </g>
+    <!-- labels -->
+    <g font-family="'Familjen Grotesk',sans-serif" font-size="15" fill="currentColor">
+     <text x="398" y="72">Residue fines</text>
+     <line x1="386" y1="67" x2="364" y2="67" stroke="currentColor"/>
+     <text x="436" y="246">Roller press</text>
+     <line x1="428" y1="241" x2="420" y2="241" stroke="currentColor"/>
+     <text x="160" y="500">Briquettes, 30 to 60 mm</text>
+    </g>
+   </svg>
+   <button class="pause" id="pauseBtn" aria-label="Pause animation" aria-pressed="false">
+    <svg viewBox="0 0 16 16" aria-hidden="true" id="pauseIco"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
+   </button>
+  </div>
+  </div>
+  <div class="steps">
+   <div class="rail" aria-hidden="true"><span class="pulse"></span></div>
+   <div class="step"><div class="dot">1</div><h3>Characterise</h3><p>We test your residue for carbon, iron, ash, sulphur and moisture.</p></div>
+   <div class="step"><div class="dot">2</div><h3>Formulate</h3><p>We design the binder and blend for that residue and that furnace.</p></div>
+   <div class="step"><div class="dot">3</div><h3>Validate</h3><p>Lab briquettes are tested for strength, water resistance and heat, then trialled at your plant.</p></div>
+   <div class="step"><div class="dot">4</div><h3>Specify</h3><p>The proven recipe gets a written operating window and QC protocol.</p></div>
+   <div class="step"><div class="dot">5</div><h3>Supply</h3><p>We produce to spec and deliver with a QC certificate on every lot.</p></div>
+  </div>
+  <div class="layers">
+   <div><b>Feasibility studies</b>Residue characterisation for plants that want the data first.</div>
+   <div><b>Formulation</b>Binder and recipe development for each residue and furnace pair.</div>
+   <div><b>Pilot validation</b>Trials run under your operations team's supervision.</div>
+   <div><b>Briquette supply</b>Steady lots from our Chhattisgarh plant, ex-works or delivered.</div>
+   <div><b>Licensing</b>Proven recipes and process controls licensed to other sites.</div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUCT -->
+<section id="product" class="s-paper">
+ <div class="wrap prod">
+  <div class="briq-art">
+   <svg viewBox="50 140 440 380" role="img" aria-labelledby="bqT">
+    <title id="bqT">A stack of pillow-shaped carbon and iron briquettes</title>
+    <defs>
+     <radialGradient id="bqR" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#5A524D"/><stop offset=".45" stop-color="#2A2623"/><stop offset="1" stop-color="#0D0C0B"/></radialGradient>
+     <radialGradient id="bqF" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#7A4A3C"/><stop offset=".5" stop-color="#3B231C"/><stop offset="1" stop-color="#140C0A"/></radialGradient>
+     <g id="pil"><ellipse cx="0" cy="0" rx="74" ry="46"/><ellipse cx="-20" cy="-16" rx="32" ry="10" fill="#fff" opacity=".1"/></g>
+    </defs>
+    <ellipse cx="260" cy="452" rx="220" ry="26" fill="#1C2B24" opacity=".1"/>
+    <use href="#pil" x="150" y="400" fill="url(#bqR)"/>
+    <use href="#pil" x="300" y="408" fill="url(#bqF)"/>
+    <use href="#pil" x="410" y="392" fill="url(#bqR)"/>
+    <use href="#pil" x="226" y="336" fill="url(#bqF)"/>
+    <use href="#pil" x="364" y="330" fill="url(#bqR)"/>
+    <use href="#pil" x="292" y="266" fill="url(#bqR)"/>
+    <use href="#pil" x="160" y="290" fill="url(#bqR)" transform="rotate(-8 160 290)"/>
+    <g font-family="'Familjen Grotesk',sans-serif" font-size="15" fill="#1C2B24">
+     <text x="300" y="168">Carbon briquette</text>
+     <line x1="300" y1="176" x2="296" y2="224" stroke="#1C2B24"/>
+     <text x="300" y="500">Fe-bearing briquette</text>
+     <line x1="320" y1="486" x2="305" y2="452" stroke="#1C2B24"/>
+    </g>
+   </svg>
+  </div>
+  <div>
+   <h2>Carbon and Fe briquettes, specified for your furnace.</h2>
+   <div class="streams">
+    <div><b>Carbon carriers</b>Coal fines, coke breeze, char</div>
+    <div><b>Iron carriers</b>Mill scale, flue dust, sludge</div>
+   </div>
+   <table class="stack">
+    <thead><tr><th>Parameter</th><th>Target</th><th>Method</th></tr></thead>
+    <tbody id="spec"></tbody>
+   </table>
+   <p class="note">We confirm every target against your furnace during the trial protocol. Each lot ships with a QC certificate. Third-party assay on request.</p>
+  </div>
+ </div>
+</section>
+
+<!-- TRIAL -->
+<section id="trial" class="s-ink">
+ <div class="wrap">
+  <h2>A five-week trial at your plant, at our cost.</h2>
+  <p class="lede">You keep control of the furnace. We bring the briquettes, the metallurgist and the written stop criteria.</p>
+  <div class="weeks">
+   <div class="wk"><b>Week 1</b><span>Baseline data collection</span><i class="fill"></i></div>
+   <div class="wk"><b>Week 2</b><span>Ramp from 0% to 5%</span><i class="fill"></i></div>
+   <div class="wk hot"><b>Weeks 3 and 4</b><span>Steady state at 5%</span><i class="fill"></i></div>
+   <div class="wk"><b>Week 5</b><span>Report and review</span><i class="fill"></i></div>
+  </div>
+  <div class="tgrid">
+   <ul class="checks">
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Protocol signed before start.</b> Scope, substitution rate and stop criteria agreed in writing.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>No capex, no process change.</b> Axiom bears the full cost of trial briquettes.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Metallurgist on site.</b> Daily monitoring against your baseline.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Stopped within 24 hours.</b> Any deviation in flue-gas temperature, productivity or quality halts the trial and the briquettes are withdrawn.</div></li>
+   </ul>
+   <div>
+    <h3>Terms after a successful trial</h3>
+    <dl class="terms">
+     <dt>Supply</dt><dd><span class="num">500 t/month</span> to start, scalable to <span class="num">3,000 t/month</span></dd>
+     <dt>Price</dt><dd>Quoted per lot, indexed to the coal basket or fixed at supply</dd>
+     <dt>Payment</dt><dd>30 days from delivery, against QC certificate</dd>
+     <dt>Delivery</dt><dd>To your plant gate, or ex-works at our site</dd>
+     <dt>Term</dt><dd>12 months, renewable after performance review</dd>
+    </dl>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section id="compliance" class="s-green">
+ <div class="wrap">
+  <h2>Numbers your ESG team can file.</h2>
+  <p class="lede">Every tonne of coke and injected coal displaced lowers your GHG intensity. We measure it during the trial and hand it over in a form your sustainability team can use.</p>
+  <div class="metrics">
+   <div class="metric"><b class="num">~76 kg</b><p>Industrial residue diverted from landfill per tonne of hot metal. Reportable as waste utilisation.</p></div>
+   <div class="metric"><b class="num">~6 kg</b><p>Coke and injected coal displaced per tonne of hot metal at 5% substitution. Verified per trial.</p></div>
+   <div class="metric"><b>Signed</b><p>A tCO₂-avoided report, ready to file with your CCTS and Green Steel Taxonomy disclosures.</p></div>
+  </div>
+  <div class="regs">
+   <div><h3>CCTS headroom</h3><p>Lower emission intensity improves your position against Carbon Credit Trading Scheme targets from FY 2025-26.</p></div>
+   <div><h3>Green Steel Taxonomy</h3><p>A better star rating, and an edge in procurement tenders that score it.</p></div>
+   <div><h3>No extra measurement</h3><p>Displacement data comes packaged for disclosure. Your team adds nothing to its workload.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- COMPANY -->
+<section id="company" class="s-paper">
+ <div class="wrap co">
+  <div>
+   <h2>Built in Chhattisgarh, for the world.</h2>
+   <p class="lede">Axiom Green Tech is an agglomeration technology company and the trading name of Axiom Energy Private Limited. We develop the formulations, test protocols and process designs that turn industrial residue into briquettes, agglomerates and engineered feedstock. We supply from our own plant, planned for Raipur, and build every proven method to be licensed to plants in India and abroad. We are incubated at NIT Raipur's Foundation for Innovation and Entrepreneurship.</p>
+   <div class="cluster">
+    <h3>Where we start</h3>
+    <ul><li>Siltara</li><li>Urla</li><li>Borjhara</li><li>Raigarh</li><li>Bhilai</li></ul>
+   </div>
+  </div>
+  <div>
+   <h3>Leadership</h3>
+   <div class="people">
+    <div class="person"><b>Shishir Ranjan</b><span>Managing Director. Leads the plant and its operations.</span></div>
+    <div class="person"><b>Sameer Ranjan</b><span>Leads business development and R&amp;D.</span></div>
+    <div class="person"><b>Bhupender Singh</b><span>Chief Business Officer. Leads go-to-market and customer partnerships.</span></div>
+   </div>
+   <p class="big-line">India keeps the resource. The world licenses the method.</p>
+   <p class="note" style="margin-top:var(--s3)">We serve DRI, sponge iron, induction furnace and blast furnace operators. Plant heads, procurement and EHS teams all get the data they need before a single briquette is charged.</p>
+  </div>
+ </div>
+</section>
+
+
+<!-- ADVISORS -->
+<section id="advisors" class="s-paper2" hidden>
+ <div class="wrap">
+  <h2>Our advisors</h2>
+  <p class="lede">The people who guide our technical and commercial decisions.</p>
+  <div class="adv" id="advList"></div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="s-ink">
+ <div class="wrap ct">
+  <div>
+   <h2>Talk to us about a trial.</h2>
+   <p class="lede">Tell us your furnace type and daily output. We will reply with a sampling plan and a draft trial protocol.</p>
+   <div class="card-who" id="who">
+    <b>Shishir Ranjan</b>
+    <span>Managing Director, Axiom Green Tech</span>
+    <span>Raipur, Chhattisgarh</span>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <div class="f"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required><span class="err" id="eName"></span></div>
+   <div class="f"><label for="fCo">Company and plant</label><input id="fCo" name="company" autocomplete="organization" required><span class="err" id="eCo"></span></div>
+   <div class="f"><label for="fType">Furnace type</label>
+    <select id="fType" name="type"><option>Blast furnace</option><option>DRI / sponge iron kiln</option><option>Induction furnace</option><option>Other</option></select></div>
+   <div class="f"><label for="fOut">Hot metal or DRI output, t/day</label><input id="fOut" name="output" inputmode="numeric"></div>
+   <div class="f"><label for="fMail">Work email</label><input id="fMail" name="email" type="email" autocomplete="email" required><span class="err" id="eMail"></span></div>
+   <div class="f"><label for="fPh">Phone</label><input id="fPh" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="f full"><label for="fMsg">Residues you generate</label><textarea id="fMsg" name="msg" placeholder="Coke breeze, mill scale, flue dust..."></textarea></div>
+   <div class="f full"><button class="btn solid" type="submit">Prepare trial request</button></div>
+   <div class="ok" id="ok" role="status" aria-live="polite">
+    <b>Your trial request is ready.</b>
+    <pre id="okText"></pre>
+    <div class="ctas" style="margin:0" id="okActions"><button class="btn solid" type="button" id="copyBtn">Copy request</button></div>
+   </div>
+  </form>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="logo-light.png" alt="Axiom Green Tech" width="208" height="51">
+  <span>Axiom Energy Private Limited, Raipur, Chhattisgarh</span>
+  <span>Incubated at NIT Raipur FIE · © 2026</span>
+ </div>
+</footer>
+
+<script>
+{
+/* Contact details for Shishir Ranjan. Fill these in and the page shows them and builds an email link. */
+const CONTACT={email:'',phone:''};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+
+/* Advisors. Fill in name, role and one line; add a photo as a data: URI in img if you have one.
+   The section stays hidden on the live page until at least one advisor has a name.
+   Open the page with #advisors-preview at the end of the link to see the empty slots. */
+const ADVISORS=[
+ {name:'Dr. Samir Bajpai',role:'Professor of Civil Engineering, NIT Raipur',
+  line:'Dr. Bajpai has taught at NIT Raipur since 1990, with research in environmental engineering, including water quality and pollutants from waste burning. He heads the institute\u2019s Career Development Centre and leads its centre for the cGanga programme with IIT Kanpur. He is an alumnus of NIT Raipur and IIT Kanpur.',img:''},
+ {name:'',role:'',line:'',img:''},
+ {name:'',role:'',line:'',img:''},
+ {name:'',role:'',line:'',img:''}];
+const advSec=document.getElementById('advisors'),advList=document.getElementById('advList'),advNav=document.getElementById('advNav');
+const initials=n=>n.replace(/^(Dr|Mr|Mrs|Ms|Prof)\.?\s+/i,'').split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+const renderAdv=()=>{
+ const preview=location.hash==='#advisors-preview';
+ const list=preview?ADVISORS:ADVISORS.filter(a=>a.name.trim());
+ if(!list.length){advSec.hidden=true;advNav.hidden=true;return;}
+ advSec.hidden=false;advNav.hidden=false;advList.classList.toggle('one',list.length===1);
+ advList.innerHTML=list.map(a=>a.name.trim()
+  ?`<article><div class="ph">${a.img?`<img src="${esc(a.img)}" alt="${esc(a.name)}">`:esc(initials(a.name))}</div><div><h3>${esc(a.name)}</h3><span class="role">${esc(a.role)}</span><p>${esc(a.line)}</p></div></article>`
+  :`<article class="empty"><div class="ph"></div><div><h3>Advisor name</h3><span class="role">Role and organisation</span><p>One line on what they bring to Axiom.</p></div></article>`).join('');
+ if(preview)advSec.scrollIntoView();
+};
+renderAdv();addEventListener('hashchange',renderAdv);
+
+/* spec table */
+const spec=[
+ ['GCV','3,800–4,500 kcal/kg','Bomb calorimeter'],
+ ['Fixed carbon','35–45%','Proximate'],
+ ['Fe content','30–40%','XRF'],
+ ['Sulphur','≤ 1.0%','Ultimate'],
+ ['Moisture, as sold','≤ 8%','IS 1350'],
+ ['Size','30–60 mm','Sieve'],
+ ['Cold compressive strength','≥ 100 kg/cm²','ISO 4700'],
+ ['Water resistance','≥ 70% CCS after 24 h','Internal'],
+ ['Ash fusion temperature','> 1,250 °C','ISO 540']];
+document.getElementById('spec').innerHTML=spec.map(r=>`<tr><td>${esc(r[0])}</td><td class="t">${esc(r[1])}</td><td class="m">${esc(r[2])}</td></tr>`).join('');
+
+/* waterfall */
+const MIN=17250,MAX=17750,span=MAX-MIN;
+const steps=[['Base cost',null,17690],['Lump ore',-172],['Nut coke',-102],['Coal injection',-52],['Coke rate',-40],['Briquettes',228],['Sinter + pellet',28]];
+let run=0,rows='';
+steps.forEach(([lab,d,base])=>{
+ let a,b,cls,val;
+ if(d===null){run=base;a=MIN;b=base;cls='b-base';val=base.toLocaleString('en-IN');}
+ else{const n=run+d;a=Math.min(run,n);b=Math.max(run,n);cls=d<0?'b-down':'b-up';val=(d<0?'−':'+')+Math.abs(d);run=n;}
+ const l=(a-MIN)/span*100,w=(b-a)/span*100;
+ rows+=`<div class="wrow"><span class="lab">${esc(lab)}</span><span class="track"><span class="bar-w ${cls}" style="left:${l}%;width:${w}%"></span></span><span class="val">${esc(val)}</span></div>`;
+});
+const net=17581;
+rows+=`<div class="wrow total"><span class="lab">Net cost</span><span class="track"><span class="bar-w b-base" style="left:0;width:${(net-MIN)/span*100}%"></span></span><span class="val">${net.toLocaleString('en-IN')}</span></div>`;
+rows+=`<div class="wrow"><span class="lab">Saving</span><span></span><span class="val" style="color:#2E6B4A">−109</span></div>`;
+document.getElementById('wfRows').innerHTML=rows;
+const wf=document.getElementById('wf');
+const bars=[...wf.querySelectorAll('.bar-w')];
+bars.forEach((el,i)=>el.style.transitionDelay=(i*90)+'ms');
+const wfObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){wf.classList.add('on');wfObs.disconnect();}},{threshold:.35});
+wfObs.observe(wf);
+
+
+/* hero loop */
+const lsv=document.getElementById('loopSvg'),lp=document.getElementById('loopPause'),lpI=lp.innerHTML;
+const pauseLoop=p=>{if(p){lsv.pauseAnimations();document.getElementById('loop').classList.add('paused');}else{lsv.unpauseAnimations();document.getElementById('loop').classList.remove('paused');}lp.setAttribute('aria-pressed',p);lp.setAttribute('aria-label',p?'Play animation':'Pause animation');lp.innerHTML=p?'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>':lpI;};
+lp.addEventListener('click',()=>pauseLoop(lp.getAttribute('aria-pressed')!=='true'));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){lsv.setCurrentTime(2);pauseLoop(true);}
+
+/* pause press */
+const press=document.getElementById('press'),pb=document.getElementById('pauseBtn'),ico=document.getElementById('pauseIco');
+pb.addEventListener('click',()=>{
+ const p=press.classList.toggle('paused');
+ pb.setAttribute('aria-pressed',p);pb.setAttribute('aria-label',p?'Play animation':'Pause animation');
+ ico.innerHTML=p?'<path d="M4 2.5v11l9-5.5z" fill="currentColor"/>':'<rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>';
+});
+
+/* menu */
+const mb=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':'';};
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus();}});
+
+/* contact details */
+const who=document.getElementById('who');
+if(CONTACT.email){const s=document.createElement('span');s.textContent=CONTACT.email;who.appendChild(s);}
+if(CONTACT.phone){const s=document.createElement('span');s.textContent=CONTACT.phone;who.appendChild(s);}
+
+/* form */
+const form=document.getElementById('form'),ok=document.getElementById('ok'),okText=document.getElementById('okText');
+const need=[['fName','eName','Enter your name.'],['fCo','eCo','Enter your company and plant.']];
+form.addEventListener('submit',e=>{
+ e.preventDefault();let bad=null;
+ need.forEach(([i,er,msg])=>{const el=document.getElementById(i),v=el.value.trim();const t=document.getElementById(er);if(!v){t.textContent=msg;el.setAttribute('aria-invalid','true');bad=bad||el;}else{t.textContent='';el.removeAttribute('aria-invalid');}});
+ const m=document.getElementById('fMail'),em=document.getElementById('eMail');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())){em.textContent='Enter a work email like name@company.com.';m.setAttribute('aria-invalid','true');bad=bad||m;}else{em.textContent='';m.removeAttribute('aria-invalid');}
+ if(bad){bad.focus();return;}
+ const f=new FormData(form);
+ const txt=`Plant trial request for Axiom Green Tech
+Name: ${f.get('name')}
+Company and plant: ${f.get('company')}
+Furnace type: ${f.get('type')}
+Output: ${f.get('output')||'not given'} t/day
+Email: ${f.get('email')}
+Phone: ${f.get('phone')||'not given'}
+Residues: ${f.get('msg')||'not given'}`;
+ okText.textContent=txt;
+ const acts=document.getElementById('okActions');
+ acts.querySelectorAll('a').forEach(a=>a.remove());
+ if(CONTACT.email){const a=document.createElement('a');a.className='btn line';a.href=`mailto:${CONTACT.email}?subject=${encodeURIComponent('Plant trial request')}&body=${encodeURIComponent(txt)}`;a.textContent='Email Shishir Ranjan';acts.appendChild(a);}
+ ok.classList.add('show');ok.scrollIntoView({block:'nearest',behavior:'smooth'});
+});
+document.getElementById('copyBtn').addEventListener('click',async e=>{
+ try{await navigator.clipboard.writeText(okText.textContent);e.target.textContent='Copied';}catch(_){e.target.textContent='Select the text to copy';}
+ setTimeout(()=>e.target.textContent='Copy request',2200);
+});
+}
+</script>
+
+<script>
+{
+const ids=["coke","cC","ore","feO","b","cB","feB","pC","pO","pB","eta","rB","rO","kO","kS","pen","prod","days","mar"];
+const $=id=>document.getElementById(id);
+const F=i=>$("c-"+i);
+const defaults={};ids.forEach(i=>defaults[i]=F(i).value);
+const v=i=>parseFloat(F(i).value)||0;
+const nf=(x,d=1)=>x.toLocaleString("en-IN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const rs=(x,d=0)=>(x<0?"−₹":"₹")+nf(Math.abs(x),d);
+const cr=x=>(x<0?"−₹":"₹")+nf(Math.abs(x)/1e7,2)+" Cr";
+const sg=(x,d=1)=>(x>=0?"+":"−")+nf(Math.abs(x),d);
+
+function model(p,bPct){
+ const b=bPct/100,cC=p.cC/100,feO=p.feO/100,cB=p.cB/100,feB=p.feB/100,eta=p.eta/100;
+ const Fe=p.ore*feO, mix=(1-b)*feO+b*feB;
+ const B=Fe/mix, oreN=(1-b)*B, briq=b*B;
+ const gO=Math.max(0,1-feO*(1+p.rO)), gB=Math.max(0,1-feB*(1+p.rB)-cB);
+ const gBase=p.ore*gO, gNew=oreN*gO+briq*gB;
+ const oBase=p.ore*feO*p.rO, oNew=oreN*feO*p.rO+briq*feB*p.rB;
+ const cBriq=briq*cB;
+ const k1=cC>0?cBriq*eta/cC:0, k2=-p.kO*(oNew-oBase), k3=-p.kS*(gNew-gBase);
+ const dK=k1+k2+k3, cokeN=p.coke-dK;
+ const perPct=bPct>0?dK/bPct:0;
+ const prodGain=(cokeN>0?(p.coke/cokeN-1)*100:0)-p.pen*bPct;
+ const costCoke0=p.coke*p.pC/1000, costOre0=p.ore*p.pO/1000;
+ const costCoke1=cokeN*p.pC/1000, costOre1=oreN*p.pO/1000, costBr=briq*p.pB/1000;
+ const base=costCoke0+costOre0, neu=costCoke1+costOre1+costBr, save=base-neu;
+ const be=briq>0?(base-costCoke1-costOre1)*1000/briq:0;
+ return {Fe,B,oreN,briq,gBase,gNew,oBase,oNew,cBriq,k1,k2,k3,dK,cokeN,perPct,prodGain,costCoke0,costOre0,costCoke1,costOre1,costBr,base,neu,save,be,cCokeBase:p.coke*cC,cCokeNew:cokeN*cC};
+}
+const params=()=>{const p={};ids.forEach(i=>p[i]=v(i));return p;};
+
+function bridge(el,rows){
+ const max=Math.max(...rows.map(r=>Math.abs(r[1])),1e-9);
+ el.innerHTML=rows.map(([l,x,tot])=>{
+  const w=Math.abs(x)/max*50,left=x>=0?50:50-w;
+  const col=tot?"var(--ink)":(x>=0?"var(--green)":"#A3412A");
+  return `<div class="br${tot?' tot':''}"><span>${l}</span><span class="t"><i style="left:${left}%;width:${w}%;background:${col}"></i><em></em></span><span class="n ${x>=0?'pos':'neg'}">${sg(x,1)}</span></div>`;
+ }).join("");
+}
+
+const svg=$("c-svg"),chart=$("c-chart"),tip=$("c-tip");
+let S=[],cur=5,lastText="";
+function draw(){
+ const W=chart.clientWidth,H=chart.clientHeight,narrow=W<520;
+ const m={l:narrow?44:60,r:8,t:12,b:34};
+ if(!S.length||W<10)return;
+ const all=[0,...S.map(s=>s.save)],mx=Math.max(...all),mn=Math.min(...all);
+ const pad=(mx-mn)*0.1||10,ymax=mx+pad,ymin=Math.min(0,mn-pad);
+ const y=val=>m.t+(ymax-val)/(ymax-ymin)*(H-m.t-m.b);
+ const bw=(W-m.l-m.r)/S.length;
+ let g="";
+ for(let i=0;i<=4;i++){const tv=ymin+(ymax-ymin)*i/4;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(tv)}" y2="${y(tv)}" stroke="rgba(28,43,36,.1)"/><text x="${m.l-8}" y="${y(tv)+4}" text-anchor="end" font-size="12" fill="#3D4A43">${nf(tv,0)}</text>`;}
+ S.forEach((s,i)=>{
+  const x=m.l+i*bw+bw*.18,w=bw*.64,y0=y(0),y1=y(s.save),top=Math.min(y0,y1),h=Math.max(1,Math.abs(y1-y0));
+  const near=Math.abs(s.x-cur)<0.01;
+  const col=s.save<0?"#A3412A":(near?"#B18F24":"#2E6B4A");
+  g+=`<rect x="${x}" y="${top}" width="${w}" height="${h}" rx="3" fill="${col}"/><rect class="hit" data-i="${i}" x="${m.l+i*bw}" y="${m.t}" width="${bw}" height="${H-m.t-m.b}" fill="transparent"/><text x="${x+w/2}" y="${H-m.b+18}" text-anchor="middle" font-size="12" fill="#3D4A43">${s.x}%</text>`;
+ });
+ g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(0)}" y2="${y(0)}" stroke="rgba(28,43,36,.45)"/>`;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ svg.innerHTML=g;
+}
+const ro=new ResizeObserver(draw);ro.observe(chart);
+svg.addEventListener("pointermove",e=>{
+ const h=e.target.closest(".hit");if(!h){tip.style.display="none";return;}
+ const s=S[+h.dataset.i],r=chart.getBoundingClientRect();
+ tip.style.display="block";
+ tip.innerHTML=`<b>${s.x}% briquette</b><br>Saving ${rs(s.save)}/tHM<br>Coke cut ${nf(s.dK,1)} kg/tHM<br>Productivity ${sg(s.prodGain,2)}%`;
+ let lx=e.clientX-r.left+12;if(lx>r.width-180)lx-=196;tip.style.left=lx+"px";tip.style.top=Math.max(0,e.clientY-r.top-40)+"px";
+});
+svg.addEventListener("pointerleave",()=>tip.style.display="none");
+
+function calc(){
+ const p=params(),bPct=p.b,r=model(p,bPct);cur=bPct;
+ const extra=p.prod*r.prodGain/100;
+ $("k-save").innerHTML=`${rs(r.save)}<small>/tHM</small>`;
+ $("k-save").className="v "+(r.save>=0?"pos":"neg");
+ $("k-saveS").innerHTML=`Burden ${rs(r.base)} to ${rs(r.neu)} per tHM. <b>${cr(r.save*p.prod*(1+r.prodGain/100)*p.days)} a year.</b>`;
+ $("k-prod").innerHTML=`${sg(r.prodGain,2)}<small>%</small>`;
+ $("k-prod").className="v "+(r.prodGain>=0?"":"neg");
+ $("k-prodS").innerHTML=`About <b>${nf(extra,0)} tHM a day</b>, or ${nf(extra*p.days/1000,1)} kt a year.`;
+ $("k-fuel").innerHTML=`${nf(r.perPct,2)}<small>kg/tHM</small>`;
+ $("k-fuelS").innerHTML=`Total coke cut <b>${nf(r.dK,1)} kg/tHM</b> at ${nf(bPct,1)}% briquette, ${nf(p.coke?r.dK/p.coke*100:0,2)}% of your coke rate.`;
+ $("m-coke").textContent=nf(r.cokeN,1)+" kg/tHM";
+ $("m-briq").textContent=nf(r.briq,1)+" kg/tHM";
+ const ann=r.save*p.prod*(1+r.prodGain/100)*p.days+extra*p.days*p.mar;
+ $("m-ann").textContent=cr(ann);
+ bridge($("c-wfk"),[["Briquette carbon",r.k1],["Less oxygen to remove",r.k2],["Extra slag",r.k3],["Net coke cut",r.dK,true]]);
+ bridge($("c-wfc"),[["Coke saved",r.costCoke0-r.costCoke1],["Ore displaced",r.costOre0-r.costOre1],["Briquettes bought",-r.costBr],["Net saving",r.save,true]]);
+ const row=(l,a,b,u)=>{const d=b-a;return `<tr><td>${l}</td><td class="r">${nf(a,1)}</td><td class="r">${nf(b,1)}</td><td class="r ${d>0?'':'pos'}">${sg(d,1)}</td><td>${u}</td></tr>`;};
+ $("c-mb").innerHTML=`<thead><tr><th>Item</th><th class="r">Base</th><th class="r">With briquette</th><th class="r">Change</th><th>Unit</th></tr></thead><tbody>`+
+  row("Iron ore",p.ore,r.oreN,"kg/tHM")+row("Briquette",0,r.briq,"kg/tHM")+row("Total ferrous burden",p.ore,r.B,"kg/tHM")+row("Fe input, held constant",r.Fe,r.Fe,"kg/tHM")+row("Coke",p.coke,r.cokeN,"kg/tHM")+row("Carbon from coke",r.cCokeBase,r.cCokeNew,"kg/tHM")+row("Carbon from briquette",0,r.cBriq,"kg/tHM")+row("Total carbon charged",r.cCokeBase,r.cCokeNew+r.cBriq,"kg/tHM")+row("Oxygen to remove",r.oBase,r.oNew,"kg/tHM")+row("Gangue to slag, approx.",r.gBase,r.gNew,"kg/tHM")+
+  `<tr><td><b>Burden cost</b></td><td class="r"><b>${rs(r.base)}</b></td><td class="r"><b>${rs(r.neu)}</b></td><td class="r ${r.save>=0?'pos':'neg'}"><b>${sg(-r.save,0)}</b></td><td>₹/tHM</td></tr></tbody>`;
+ const levels=[1,2,3,4,5,6,8,10,12,15];
+ S=levels.map(x=>({x,...model(p,x)}));
+ draw();
+ lastText=`Axiom Green Tech blast furnace calculator
+Briquette share: ${nf(bPct,1)}% of ferrous burden (${nf(r.briq,1)} kg/tHM)
+Burden cost saving: Rs ${nf(r.save,0)}/tHM
+Productivity change: ${nf(r.prodGain,2)}%
+Coke cut: ${nf(r.dK,1)} kg/tHM (${nf(r.perPct,2)} kg/tHM per 1% briquette)
+New coke rate: ${nf(r.cokeN,1)} kg/tHM
+Annual benefit: ${cr(ann)}
+Inputs: coke ${p.coke} kg/tHM at Rs ${p.pC}/t, ore ${p.ore} kg/tHM at ${p.feO}% Fe and Rs ${p.pO}/t, briquette ${p.cB}% C, ${p.feB}% Fe at Rs ${p.pB}/t, ${p.prod} tHM/d`;
+}
+ids.forEach(i=>F(i).addEventListener("input",()=>{if(i==="b")$("c-bS").value=F("b").value;calc();}));
+$("c-bS").addEventListener("input",()=>{F("b").value=$("c-bS").value;calc();});
+$("c-reset").addEventListener("click",()=>{ids.forEach(i=>F(i).value=defaults[i]);$("c-bS").value=defaults.b;calc();$("c-msg").textContent="Defaults restored.";});
+$("c-copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(lastText);$("c-msg").textContent="Results copied.";}catch(_){$("c-msg").textContent="Copying is blocked here. Use the trial request button instead.";}});
+$("c-send").addEventListener("click",()=>{const t=$("fMsg");if(t){t.value=(t.value?t.value+"\n\n":"")+lastText;}const ty=$("fType");if(ty)ty.value="Blast furnace";const o=$("fOut");if(o&&!o.value)o.value=F("prod").value;});
+calc();
+}
+</script>
+</body>
+</html>
