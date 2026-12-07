@@ -15,7 +15,7 @@
 /*
 VOICE: a materials supplier that talks like a plant metallurgist. Plain, numeric, sure.
 IDEA: the page behaves like a mill test certificate: measured, stamped, signed.
-PICTURE: a roller press pressing residue fines into briquettes, running in the hero.
+PICTURE: the gold infinity loop in the hero; a hydraulic press in Process.
 COLOUR and TYPE: from the logo: paper ground, forest ink, logo green, gold accent; Familjen Grotesk.
 LAYOUT: full-bleed colour bands, one screen each, 1240px grid, 8px spacing scale.
 */
@@ -150,7 +150,7 @@ td.t{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
 td.m{color:var(--sub)}
 .note{font-size:15px;color:var(--sub);margin:0}
 
-.weeks{display:grid;grid-template-columns:1fr 1fr 2fr 1fr;gap:var(--s1);margin:0 0 var(--s5)}
+.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s1);margin:0 0 var(--s5)}
 .wk{background:var(--panel);padding:var(--s2) var(--s2) 20px;border-radius:4px;position:relative;overflow:hidden}
 .wk b{display:block;font-size:14px;color:var(--sub);font-weight:600;margin-bottom:4px}
 .wk span{font-weight:700;font-size:17px;line-height:1.25;display:block}
@@ -239,6 +239,14 @@ footer span{color:var(--sub)}
 .proc-top .lede{margin-bottom:0}
 #process .press{color:var(--bone);max-width:440px;justify-self:end}
 #problem h2{font-size:clamp(40px,5.6vw,84px);max-width:14ch;letter-spacing:-.04em;line-height:1}
+
+
+.ram{animation:ram 2.4s cubic-bezier(.77,0,.175,1) infinite}
+@keyframes ram{0%,12%{transform:translateY(0)}42%,58%{transform:translateY(60px)}88%,100%{transform:translateY(0)}}
+.fine2{animation:chute 1.5s linear infinite;opacity:0}
+@keyframes chute{0%{transform:translate(0,0);opacity:0}12%{opacity:1}85%{opacity:1}100%{transform:translate(132px,78px);opacity:0}}
+.hbriq{animation:hride 4.8s linear infinite;opacity:0}
+@keyframes hride{0%{transform:translate(0,0);opacity:0}6%{opacity:1}22%{transform:translate(34px,86px)}100%{transform:translate(170px,86px);opacity:1}}
 
 /* calculator */
 #calculator{min-height:0}
@@ -334,7 +342,6 @@ form.cin{display:block}
  .ctas .btn{width:100%}
  .steps,.layers,.streams,.flow{grid-template-columns:minmax(0,1fr)}
  .weeks{grid-template-columns:1fr 1fr}
- .wk:nth-child(3){grid-column:1/-1}
  form{grid-template-columns:minmax(0,1fr)}
  .wf{padding:var(--s3)}
  .wrow{grid-template-columns:6.5em minmax(0,1fr) 4.4em;font-size:14px;gap:8px}
@@ -347,7 +354,7 @@ form.cin{display:block}
 @media(max-width:400px){#product table{font-size:13px}#product td.t{white-space:normal}#product th,#product td{padding-right:8px}}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition-duration:1ms!important}
- .fine,.briq{opacity:1}
+ .fine,.briq,.fine2,.hbriq{opacity:1}
  .bar-w{transform:scaleX(1)}
  .wk .fill{width:100%}
  .pulse,.pause{display:none}
@@ -388,7 +395,7 @@ form.cin{display:block}
    </div>
    <div class="facts">
     <div><b class="num">₹33–147 / t</b><span>lower hot metal cost at 5% substitution</span></div>
-    <div><b>Zero capex</b><span>five-week trial run at our cost</span></div>
+    <div><b class="num">Up to 3,000 t/month</b><span>supply per plant, starting at 500 t</span></div>
    </div>
   </div>
 
@@ -448,12 +455,12 @@ form.cin{display:block}
  <div class="wrap sav">
   <div>
    <h2>₹1.7 to 7.4 crore a year back on a 2,000 t/day plant.</h2>
-   <p class="lede">At 5% substitution, 76 kg of briquettes per tonne of hot metal displace lump ore, nut coke, injected coal and coke. The displaced materials are worth more than the briquettes that replace them. How much you keep depends on the briquette price.</p>
+   <p class="lede">At 5% substitution, the briquettes displace lump ore, nut coke, injected coal and coke. The displaced materials are worth more than the briquettes that replace them. How much you keep depends on the briquette price.</p>
    <div class="stats">
     <div><b class="num">₹33–147 / t</b><span>lower hot metal cost</span></div>
-    <div><b class="num">₹2,500–4,000 / t</b><span>briquette price range modelled</span></div>
+    <div><b class="num">~76 kg</b><span>briquettes per tonne of hot metal</span></div>
    </div>
-   <p class="basis">Basis: 2,000 t/day hot metal plant at 5% briquette substitution, from Axiom's partner profitability model. The top of the range is a ₹2,500/t briquette price, the bottom ₹4,000/t. The bridge shows one case inside it. These are estimates until your own trial confirms them. <a href="#calculator">Run your own numbers in the calculator</a>.</p>
+   <p class="basis">Basis: 2,000 t/day hot metal plant at 5% briquette substitution, from Axiom's partner profitability model. The range reflects briquette grade and price. The bridge shows one case inside it. These are estimates until your own trial confirms them. <a href="#calculator">Run your own numbers in the calculator</a>.</p>
   </div>
   <div class="wf" id="wf" role="figure" aria-label="Hot metal cost bridge from 17,690 to 17,581 rupees per tonne">
    <h3>One case: cost bridge, ₹ per tonne of hot metal</h3>
@@ -484,7 +491,7 @@ form.cin{display:block}
     <h3>Prices delivered at the furnace</h3>
     <div class="cf"><label for="c-pC">Coke</label><div class="ci"><input id="c-pC" type="number" value="38000" step="100" inputmode="decimal"><span>₹/t</span></div></div>
     <div class="cf"><label for="c-pO">Iron ore</label><div class="ci"><input id="c-pO" type="number" value="6500" step="50" inputmode="decimal"><span>₹/t</span></div></div>
-    <div class="cf"><label for="c-pB">Briquette<small>incl. binder and processing</small></label><div class="ci"><input id="c-pB" type="number" value="3500" step="50" inputmode="decimal"><span>₹/t</span></div></div>
+    <div class="cf"><label for="c-pB">Briquette<small>from your Axiom quote</small></label><div class="ci"><input id="c-pB" type="number" value="" placeholder="Quote" step="50" inputmode="decimal"><span>₹/t</span></div></div>
     <details>
      <summary>Plant and technical assumptions</summary>
      <div class="cf"><label for="c-prod">Hot metal output</label><div class="ci"><input id="c-prod" type="number" value="8000" step="100" inputmode="decimal"><span>tHM/d</span></div></div>
@@ -520,7 +527,7 @@ form.cin{display:block}
     <div class="cmore">
      <details><summary>Burden and mass balance, base against briquette case</summary><div class="sens"><table id="c-mb"></table></div></details>
     </div>
-    <div class="ccta"><p><b>These are screening estimates.</b>A five-week trial at your plant turns them into measured numbers.</p><a class="btn solid" href="#contact" id="c-send">Send results with a trial request</a></div>
+    <div class="ccta"><p><b>These are screening estimates.</b>A supervised trial at your plant turns them into measured numbers.</p><a class="btn solid" href="#contact" id="c-send">Send results with a trial request</a></div>
    </div>
   </div>
  </div>
@@ -532,79 +539,54 @@ form.cin{display:block}
   <div class="proc-top">
    <div>
     <h2>From a residue sample to a recipe your furnace accepts.</h2>
-    <p class="lede">Every briquette starts as a sample from your plant. We work out what it can carry, then build the recipe around your furnace. The roller press comes last, once the recipe is proven.</p>
+    <p class="lede">Every briquette starts as a sample from your plant. We work out what it can carry, then build the recipe around your furnace. The hydraulic press comes last, once the recipe is proven.</p>
    </div>
    <div class="press" id="press">
    <svg viewBox="0 0 560 520" role="img" aria-labelledby="pressT">
-    <title id="pressT">A roller press compacting residue fines into briquettes that ride out on a conveyor</title>
+    <title id="pressT">A hydraulic press compacting residue fines in a mould, with finished briquettes riding out on a conveyor</title>
     <defs>
      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2724"/><stop offset="1" stop-color="#131211"/></linearGradient>
-     <linearGradient id="rollG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A4440"/><stop offset="1" stop-color="#1C1A18"/></linearGradient>
+     <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A534E"/><stop offset=".45" stop-color="#8C837C"/><stop offset="1" stop-color="#3A3532"/></linearGradient>
      <linearGradient id="bq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3532"/><stop offset=".55" stop-color="#1D1A18"/><stop offset="1" stop-color="#0E0D0C"/></linearGradient>
      <g id="brq"><rect x="-19" y="-12" width="38" height="24" rx="12" fill="url(#bq)"/><rect x="-13" y="-8" width="20" height="5" rx="2.5" fill="#6B625C" opacity=".55"/><rect x="-19" y="-12" width="38" height="24" rx="12" fill="none" stroke="#B18F24" stroke-opacity=".6"/></g>
     </defs>
-    <!-- ground shadow -->
-    <ellipse cx="300" cy="470" rx="250" ry="18" fill="#1C2B24" opacity=".08"/>
-    <!-- hopper -->
-    <path d="M178 40h204l-52 92h-100z" fill="url(#steel)"/>
-    <path d="M178 40h204" stroke="#6B625C" stroke-width="3"/>
-    <path d="M196 52h168l-8 14H204z" fill="#2E6B4A"/>
-    <rect x="248" y="132" width="64" height="20" fill="#1C1A18"/>
-    <!-- falling fines -->
-    <g fill="#B9AFA8">
-     <circle class="fine" cx="262" cy="156" r="3" style="animation-delay:0s"/>
-     <circle class="fine" cx="276" cy="152" r="2.4" style="animation-delay:.25s"/>
-     <circle class="fine" cx="289" cy="158" r="3.2" style="animation-delay:.5s"/>
-     <circle class="fine" cx="300" cy="153" r="2.2" style="animation-delay:.75s"/>
-     <circle class="fine" cx="270" cy="150" r="2" style="animation-delay:.9s"/>
-     <circle class="fine" cx="294" cy="150" r="2.6" style="animation-delay:.15s"/>
+    <ellipse cx="300" cy="470" rx="250" ry="18" fill="#1C2B24" opacity=".18"/>
+    <path d="M40 150h112l-32 60H72z" fill="url(#steel)"/>
+    <path d="M40 150h112" stroke="#6B625C" stroke-width="3"/>
+    <path d="M56 160h80l-6 12H62z" fill="#2E6B4A"/>
+    <path d="M84 210h22l136 80-10 10z" fill="#2B2724"/>
+    <g fill="#B9AFA8"><circle class="fine2" cx="98" cy="214" r="2.2" style="animation-delay:0.00s"/><circle class="fine2" cx="101" cy="217" r="2.8" style="animation-delay:0.22s"/><circle class="fine2" cx="104" cy="214" r="3.4" style="animation-delay:0.44s"/><circle class="fine2" cx="107" cy="217" r="2.2" style="animation-delay:0.66s"/><circle class="fine2" cx="110" cy="214" r="2.8" style="animation-delay:0.88s"/><circle class="fine2" cx="113" cy="217" r="3.4" style="animation-delay:1.10s"/><circle class="fine2" cx="116" cy="214" r="2.2" style="animation-delay:1.32s"/></g>
+    <rect x="446" y="112" width="84" height="64" rx="6" fill="url(#steel)"/>
+    <circle cx="470" cy="144" r="11" fill="#1C2B24" stroke="#ECD87F" stroke-width="2"/>
+    <path d="M470 144 l6 -6" stroke="#ECD87F" stroke-width="2"/>
+    <rect x="490" y="128" width="28" height="8" rx="2" fill="#2E6B4A"/><rect x="490" y="144" width="28" height="8" rx="2" fill="#B18F24"/>
+    <path d="M315 104 C370 104 400 140 446 140" fill="none" stroke="#B18F24" stroke-width="5" stroke-linecap="round"/>
+    <path d="M315 122 C365 122 395 158 446 158" fill="none" stroke="#2E6B4A" stroke-width="5" stroke-linecap="round"/>
+    <rect x="150" y="70" width="22" height="292" fill="url(#steel)"/>
+    <rect x="388" y="70" width="22" height="292" fill="url(#steel)"/>
+    <rect x="130" y="40" width="300" height="46" rx="6" fill="url(#steel)"/>
+    <rect x="130" y="40" width="300" height="46" rx="6" fill="none" stroke="#6B625C" stroke-opacity=".5"/>
+    <rect x="245" y="86" width="70" height="66" rx="4" fill="url(#metal)"/>
+    <rect x="245" y="86" width="70" height="8" fill="#2B2724" opacity=".5"/>
+    <g class="ram">
+     <rect x="271" y="140" width="18" height="70" fill="#A39A93"/>
+     <rect x="215" y="206" width="130" height="22" rx="3" fill="url(#metal)"/>
+     <rect x="240" y="228" width="80" height="10" fill="#4A4440"/>
     </g>
-    <!-- press frame -->
-    <rect x="140" y="196" width="280" height="132" rx="10" fill="url(#steel)"/>
-    <rect x="140" y="196" width="280" height="132" rx="10" fill="none" stroke="#6B625C" stroke-opacity=".5"/>
-    <rect x="160" y="208" width="10" height="108" rx="3" fill="#0C0B0A"/>
-    <rect x="390" y="208" width="10" height="108" rx="3" fill="#0C0B0A"/>
-    <!-- rollers -->
-    <g class="roll">
-     <circle cx="231" cy="262" r="50" fill="url(#rollG)"/>
-     <g fill="#0E0D0C">
-      <rect x="225" y="214" width="12" height="9" rx="4"/><rect x="225" y="301" width="12" height="9" rx="4"/>
-      <rect x="183" y="257" width="9" height="12" rx="4"/><rect x="270" y="257" width="9" height="12" rx="4"/>
-      <rect x="194" y="226" width="11" height="9" rx="4" transform="rotate(-45 199 230)"/><rect x="257" y="289" width="11" height="9" rx="4" transform="rotate(-45 262 293)"/>
-      <rect x="194" y="289" width="11" height="9" rx="4" transform="rotate(45 199 293)"/><rect x="257" y="226" width="11" height="9" rx="4" transform="rotate(45 262 230)"/>
-     </g>
-     <circle cx="231" cy="262" r="14" fill="#B18F24"/><circle cx="231" cy="262" r="5" fill="#ECD87F"/>
-    </g>
-    <g class="roll ccw">
-     <circle cx="329" cy="262" r="50" fill="url(#rollG)"/>
-     <g fill="#0E0D0C">
-      <rect x="323" y="214" width="12" height="9" rx="4"/><rect x="323" y="301" width="12" height="9" rx="4"/>
-      <rect x="281" y="257" width="9" height="12" rx="4"/><rect x="368" y="257" width="9" height="12" rx="4"/>
-      <rect x="292" y="226" width="11" height="9" rx="4" transform="rotate(-45 297 230)"/><rect x="355" y="289" width="11" height="9" rx="4" transform="rotate(-45 360 293)"/>
-      <rect x="292" y="289" width="11" height="9" rx="4" transform="rotate(45 297 293)"/><rect x="355" y="226" width="11" height="9" rx="4" transform="rotate(45 360 230)"/>
-     </g>
-     <circle cx="329" cy="262" r="14" fill="#2E6B4A"/><circle cx="329" cy="262" r="5" fill="#ECD87F"/>
-    </g>
-    <!-- conveyor -->
-    <rect x="160" y="414" width="400" height="18" rx="9" fill="#131211"/>
-    <line x1="170" y1="414" x2="552" y2="414" stroke="#6B625C" stroke-width="3" stroke-dasharray="12 12" class="belt"/>
-    <g fill="#2B2724"><circle cx="178" cy="423" r="6"/><circle cx="300" cy="423" r="6"/><circle cx="420" cy="423" r="6"/><circle cx="542" cy="423" r="6"/></g>
-    <rect x="200" y="432" width="10" height="34" fill="#131211"/><rect x="510" y="432" width="10" height="34" fill="#131211"/>
-    <!-- briquettes -->
-    <g>
-     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:0s"/>
-     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-.8s"/>
-     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-1.6s"/>
-     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-2.4s"/>
-     <use href="#brq" class="briq" x="280" y="306" style="animation-delay:-3.2s"/>
-    </g>
-    <!-- labels -->
+    <rect x="205" y="292" width="150" height="46" rx="4" fill="url(#steel)"/>
+    <rect x="238" y="292" width="84" height="16" fill="#0C0B0A"/>
+    <rect x="130" y="338" width="300" height="24" rx="4" fill="url(#steel)"/>
+    <path d="M354 318 L366 312 L412 404 L398 410 Z" fill="#2B2724"/>
+    <rect x="360" y="414" width="196" height="18" rx="9" fill="#131211"/>
+    <line x1="368" y1="414" x2="548" y2="414" stroke="#6B625C" stroke-width="3" stroke-dasharray="12 12" class="belt"/>
+    <g fill="#2B2724"><circle cx="378" cy="423" r="6"/><circle cx="462" cy="423" r="6"/><circle cx="540" cy="423" r="6"/></g>
+    <rect x="384" y="432" width="10" height="34" fill="#131211"/><rect x="520" y="432" width="10" height="34" fill="#131211"/>
+    <use href="#brq" class="hbriq" x="368" y="318" style="animation-delay:1.44s"/>
+    <use href="#brq" class="hbriq" x="368" y="318" style="animation-delay:3.84s"/>
     <g font-family="'Familjen Grotesk',sans-serif" font-size="15" fill="currentColor">
-     <text x="398" y="72">Residue fines</text>
-     <line x1="386" y1="67" x2="364" y2="67" stroke="currentColor"/>
-     <text x="436" y="246">Roller press</text>
-     <line x1="428" y1="241" x2="420" y2="241" stroke="currentColor"/>
-     <text x="160" y="500">Briquettes, 30 to 60 mm</text>
+     <text x="40" y="138">Residue fines</text>
+     <text x="446" y="100">Hydraulic press</text>
+     <text x="440" y="384">Briquettes</text>
     </g>
    </svg>
    <button class="pause" id="pauseBtn" aria-label="Pause animation" aria-pressed="false">
@@ -675,18 +657,18 @@ form.cin{display:block}
 <!-- TRIAL -->
 <section id="trial" class="s-ink">
  <div class="wrap">
-  <h2>A five-week trial at your plant, at our cost.</h2>
-  <p class="lede">You keep control of the furnace. We bring the briquettes, the metallurgist and the written stop criteria.</p>
+  <h2>A supervised trial at your plant, on terms agreed in writing.</h2>
+  <p class="lede">You keep control of the furnace. We supply the briquettes, a metallurgist on site and written stop criteria.</p>
   <div class="weeks">
-   <div class="wk"><b>Week 1</b><span>Baseline data collection</span><i class="fill"></i></div>
-   <div class="wk"><b>Week 2</b><span>Ramp from 0% to 5%</span><i class="fill"></i></div>
-   <div class="wk hot"><b>Weeks 3 and 4</b><span>Steady state at 5%</span><i class="fill"></i></div>
-   <div class="wk"><b>Week 5</b><span>Report and review</span><i class="fill"></i></div>
+   <div class="wk"><b>Step 1</b><span>Residue sampling and baseline data</span><i class="fill"></i></div>
+   <div class="wk"><b>Step 2</b><span>Gradual ramp to the agreed rate</span><i class="fill"></i></div>
+   <div class="wk hot"><b>Step 3</b><span>Steady-state run, monitored daily</span><i class="fill"></i></div>
+   <div class="wk"><b>Step 4</b><span>Signed report and review</span><i class="fill"></i></div>
   </div>
   <div class="tgrid">
    <ul class="checks">
     <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Protocol signed before start.</b> Scope, substitution rate and stop criteria agreed in writing.</div></li>
-    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>No capex, no process change.</b> Axiom bears the full cost of trial briquettes.</div></li>
+    <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>No change to your process.</b> Briquettes go into your existing burden. Duration, quantities and commercial terms are set in the protocol.</div></li>
     <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Metallurgist on site.</b> Daily monitoring against your baseline.</div></li>
     <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#ECD87F"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#1C2B24" stroke-width="2.2"/></svg><div><b>Stopped within 24 hours.</b> Any deviation in flue-gas temperature, productivity or quality halts the trial and the briquettes are withdrawn.</div></li>
    </ul>
@@ -694,7 +676,7 @@ form.cin{display:block}
     <h3>Terms after a successful trial</h3>
     <dl class="terms">
      <dt>Supply</dt><dd><span class="num">500 t/month</span> to start, scalable to <span class="num">3,000 t/month</span></dd>
-     <dt>Price</dt><dd>Quoted per lot, indexed to the coal basket or fixed at supply</dd>
+     <dt>Price</dt><dd>Quoted per grade and lot. Fe-rich grades from DRI fines and mill scale are priced higher.</dd>
      <dt>Payment</dt><dd>30 days from delivery, against QC certificate</dd>
      <dt>Delivery</dt><dd>To your plant gate, or ex-works at our site</dd>
      <dt>Term</dt><dd>12 months, renewable after performance review</dd>
@@ -962,11 +944,12 @@ function bridge(el,rows){
 }
 
 const svg=$("c-svg"),chart=$("c-chart"),tip=$("c-tip");
-let S=[],cur=5,lastText="";
+let S=[],cur=5,lastText="",noP=true;
 function draw(){
  const W=chart.clientWidth,H=chart.clientHeight,narrow=W<520;
  const m={l:narrow?44:60,r:8,t:12,b:34};
  if(!S.length||W<10)return;
+ if(noP){svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" font-size="15" fill="#3D4A43">Add the briquette price from your quote to see savings by share.</text>`;return;}
  const all=[0,...S.map(s=>s.save)],mx=Math.max(...all),mn=Math.min(...all);
  const pad=(mx-mn)*0.1||10,ymax=mx+pad,ymin=Math.min(0,mn-pad);
  const y=val=>m.t+(ymax-val)/(ymax-ymin)*(H-m.t-m.b);
@@ -995,10 +978,13 @@ svg.addEventListener("pointerleave",()=>tip.style.display="none");
 
 function calc(){
  const p=params(),bPct=p.b,r=model(p,bPct);cur=bPct;
+ const hasP=F("pB").value.trim()!=="";
+ document.getElementById("calculator").classList.toggle("noprice",!hasP);
  const extra=p.prod*r.prodGain/100;
+ if(!hasP){$("k-save").innerHTML="–";$("k-save").className="v";$("k-saveS").innerHTML="Enter the briquette price from your Axiom quote to see cost savings.";}else{
  $("k-save").innerHTML=`${rs(r.save)}<small>/tHM</small>`;
  $("k-save").className="v "+(r.save>=0?"pos":"neg");
- $("k-saveS").innerHTML=`Burden ${rs(r.base)} to ${rs(r.neu)} per tHM. <b>${cr(r.save*p.prod*(1+r.prodGain/100)*p.days)} a year.</b>`;
+ $("k-saveS").innerHTML=`Burden ${rs(r.base)} to ${rs(r.neu)} per tHM. <b>${cr(r.save*p.prod*(1+r.prodGain/100)*p.days)} a year.</b>`;}
  $("k-prod").innerHTML=`${sg(r.prodGain,2)}<small>%</small>`;
  $("k-prod").className="v "+(r.prodGain>=0?"":"neg");
  $("k-prodS").innerHTML=`About <b>${nf(extra,0)} tHM a day</b>, or ${nf(extra*p.days/1000,1)} kt a year.`;
@@ -1007,9 +993,11 @@ function calc(){
  $("m-coke").textContent=nf(r.cokeN,1)+" kg/tHM";
  $("m-briq").textContent=nf(r.briq,1)+" kg/tHM";
  const ann=r.save*p.prod*(1+r.prodGain/100)*p.days+extra*p.days*p.mar;
- $("m-ann").textContent=cr(ann);
+ $("m-ann").textContent=hasP?cr(ann):"–";
  bridge($("c-wfk"),[["Briquette carbon",r.k1],["Less oxygen to remove",r.k2],["Extra slag",r.k3],["Net coke cut",r.dK,true]]);
- bridge($("c-wfc"),[["Coke saved",r.costCoke0-r.costCoke1],["Ore displaced",r.costOre0-r.costOre1],["Briquettes bought",-r.costBr],["Net saving",r.save,true]]);
+ if(hasP)bridge($("c-wfc"),[["Coke saved",r.costCoke0-r.costCoke1],["Ore displaced",r.costOre0-r.costOre1],["Briquettes bought",-r.costBr],["Net saving",r.save,true]]);
+ else $("c-wfc").innerHTML=`<p class="hint" style="margin:0">Add the briquette price from your quote to see the cost bridge.</p>`;
+ noP=!hasP;
  const row=(l,a,b,u)=>{const d=b-a;return `<tr><td>${l}</td><td class="r">${nf(a,1)}</td><td class="r">${nf(b,1)}</td><td class="r ${d>0?'':'pos'}">${sg(d,1)}</td><td>${u}</td></tr>`;};
  $("c-mb").innerHTML=`<thead><tr><th>Item</th><th class="r">Base</th><th class="r">With briquette</th><th class="r">Change</th><th>Unit</th></tr></thead><tbody>`+
   row("Iron ore",p.ore,r.oreN,"kg/tHM")+row("Briquette",0,r.briq,"kg/tHM")+row("Total ferrous burden",p.ore,r.B,"kg/tHM")+row("Fe input, held constant",r.Fe,r.Fe,"kg/tHM")+row("Coke",p.coke,r.cokeN,"kg/tHM")+row("Carbon from coke",r.cCokeBase,r.cCokeNew,"kg/tHM")+row("Carbon from briquette",0,r.cBriq,"kg/tHM")+row("Total carbon charged",r.cCokeBase,r.cCokeNew+r.cBriq,"kg/tHM")+row("Oxygen to remove",r.oBase,r.oNew,"kg/tHM")+row("Gangue to slag, approx.",r.gBase,r.gNew,"kg/tHM")+
@@ -1019,12 +1007,10 @@ function calc(){
  draw();
  lastText=`Axiom Green Tech blast furnace calculator
 Briquette share: ${nf(bPct,1)}% of ferrous burden (${nf(r.briq,1)} kg/tHM)
-Burden cost saving: Rs ${nf(r.save,0)}/tHM
-Productivity change: ${nf(r.prodGain,2)}%
+${hasP?`Burden cost saving: Rs ${nf(r.save,0)}/tHM\n`:""}Productivity change: ${nf(r.prodGain,2)}%
 Coke cut: ${nf(r.dK,1)} kg/tHM (${nf(r.perPct,2)} kg/tHM per 1% briquette)
 New coke rate: ${nf(r.cokeN,1)} kg/tHM
-Annual benefit: ${cr(ann)}
-Inputs: coke ${p.coke} kg/tHM at Rs ${p.pC}/t, ore ${p.ore} kg/tHM at ${p.feO}% Fe and Rs ${p.pO}/t, briquette ${p.cB}% C, ${p.feB}% Fe at Rs ${p.pB}/t, ${p.prod} tHM/d`;
+${hasP?`Annual benefit: ${cr(ann)}\n`:""}Inputs: coke ${p.coke} kg/tHM at Rs ${p.pC}/t, ore ${p.ore} kg/tHM at ${p.feO}% Fe and Rs ${p.pO}/t, briquette ${p.cB}% C, ${p.feB}% Fe${hasP?` at Rs ${p.pB}/t`:""}, ${p.prod} tHM/d`;
 }
 ids.forEach(i=>F(i).addEventListener("input",()=>{if(i==="b")$("c-bS").value=F("b").value;calc();}));
 $("c-bS").addEventListener("input",()=>{F("b").value=$("c-bS").value;calc();});
