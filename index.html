@@ -248,6 +248,60 @@ footer span{color:var(--sub)}
 .hbriq{animation:hride 4.8s linear infinite;opacity:0}
 @keyframes hride{0%{transform:translate(0,0);opacity:0}6%{opacity:1}22%{transform:translate(34px,86px)}100%{transform:translate(170px,86px);opacity:1}}
 
+
+/* furnaces */
+#furnaces .lede{margin-bottom:var(--s4)}
+.fx-ctrl{display:flex;align-items:center;gap:var(--s3);margin-bottom:var(--s3);flex-wrap:wrap}
+.fx-seg{display:flex;border:1.5px solid var(--ink);border-radius:40px;overflow:hidden}
+.fx-seg button{border:0;background:transparent;color:var(--ink);font:600 15px 'Familjen Grotesk',sans-serif;padding:0 20px;min-height:44px;cursor:pointer;transition:background-color 180ms ease,color 180ms ease}
+.fx-seg button[aria-pressed=true]{background:var(--ink);color:var(--bone)}
+#fxOff[aria-pressed=true]{background:#A3412A}
+.fx-prog{flex:1 1 160px;height:3px;background:rgba(28,43,36,.12);border-radius:3px;overflow:hidden}
+.fx-prog i{display:block;height:100%;width:0;background:var(--gold)}
+.fx-panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s3)}
+.fx-panel{background:#fff;border:1px solid rgba(28,43,36,.1);border-radius:10px;padding:var(--s3)}
+.fx-panel h3{margin-bottom:var(--s1)}
+.fx-panel svg{width:100%;height:auto;display:block}
+.fx-pts{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;gap:6px}
+.fx-pts li{font-size:15px;padding-left:18px;position:relative;color:var(--sub)}
+.fx-pts li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%}
+.fx-pts li.fx-off::before{background:#A3412A}.fx-pts li.fx-on::before{background:var(--green)}
+.fx .fx-on{display:none}.fx.on .fx-on{display:revert}.fx.on .fx-off{display:none}
+.fx-bf{margin:var(--s3) 0 0;font-size:16px;color:var(--sub);max-width:80ch}
+.fx-bf b{color:var(--fg)}
+.fx-t{font-family:'Familjen Grotesk',sans-serif;font-size:13px;fill:#3D4A43}.fx-w{fill:#fff;font-weight:600}.fx-h{fill:#1C2B24;font-weight:600}
+@keyframes fx-kiln{0%{transform:translateX(0);fill:#8A4A2A}65%{fill:#80858a}100%{transform:translateX(222px);fill:#80858a}}
+@keyframes fx-conv{from{transform:translateX(0)}to{transform:translateX(34px)}}
+@keyframes fx-dust{0%{transform:translate(0,0);opacity:.9}100%{transform:translate(-18px,-55px);opacity:0}}
+@keyframes fx-spin{to{stroke-dashoffset:-40}}
+@keyframes fx-flick{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes fx-fall{0%{transform:translate(0,0);opacity:1}45%{transform:translate(-95px,16px)}88%{transform:translate(-120px,100px);opacity:1}100%{transform:translate(-120px,104px);opacity:0}}
+@keyframes fx-splash{0%,84%{opacity:0;transform:scale(.3)}92%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
+@keyframes fx-temp{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.62)}}
+@keyframes fx-bub{0%{transform:translateY(0);opacity:.9}100%{transform:translateY(-22px);opacity:0}}
+.fx-kb{animation:fx-kiln 5s linear infinite}.fx-kf{animation:fx-kiln 3.4s linear infinite}
+.fx-conv{animation:fx-conv 1.2s linear infinite}.fx-dust{animation:fx-dust 1.8s ease-out infinite}
+.fx-stripe{stroke-dasharray:10 10;animation:fx-spin 1s linear infinite}.fx-flame{animation:fx-flick .5s ease-in-out infinite}
+.fx-fall{animation:fx-fall 2.4s ease-in infinite}.fx-splash{animation:fx-splash 2.4s ease-in infinite;transform-box:fill-box;transform-origin:center}
+.fx-temp{animation:fx-temp 4.8s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}.fx-bub{animation:fx-bub 1.4s ease-out infinite}
+/* faq */
+#faq{min-height:0}
+.fq-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--s5);align-items:start}
+.fq-wrap .lede{margin-bottom:var(--s3)}
+.fq-chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.fq-chip{border:1.5px solid rgba(28,43,36,.25);background:transparent;color:var(--ink);border-radius:40px;padding:0 16px;min-height:44px;font:600 14.5px 'Familjen Grotesk',sans-serif;cursor:pointer;transition:background-color 160ms ease,border-color 160ms ease,transform 160ms var(--ease)}
+.fq-chip:hover{border-color:var(--ink)}.fq-chip:active{transform:scale(.97)}
+.fq-chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bone)}
+.fq-list{border-top:1px solid var(--rule)}
+.fq{border-bottom:1px solid var(--rule)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:var(--s2);align-items:center;min-height:56px;padding:var(--s2) 0;font-weight:600;font-size:17px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-3px);transition:transform 200ms var(--ease)}
+.fq[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
+.fq p{margin:0 0 var(--s2);color:var(--sub);font-size:16px;max-width:64ch}
+@media(max-width:860px){.fx-panels,.fq-wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.fx-prog{display:none}}
+
 /* calculator */
 #calculator{min-height:0}
 .calc{display:grid;grid-template-columns:340px minmax(0,1fr);gap:var(--s4);align-items:start}
@@ -368,11 +422,13 @@ form.cin{display:block}
  <div class="wrap bar">
   <a class="brand" href="#top"><img src="logo.png" alt="Axiom Green Tech" width="260" height="64"></a>
   <nav class="main" id="nav" aria-label="Main">
+   <a href="#furnaces">Furnaces</a>
    <a href="#savings">Savings</a>
    <a href="#calculator">Calculator</a>
    <a href="#process">Process</a>
    <a href="#product">Product</a>
    <a href="#trial">Trial</a>
+   <a href="#faq">FAQ</a>
    <a href="#company">Company</a>
    <a href="#advisors" id="advNav" hidden>Advisors</a>
   </nav>
@@ -388,7 +444,7 @@ form.cin{display:block}
  <div class="wrap hero">
   <div class="hero-in">
    <h1>Carbon and iron briquettes for steel furnaces, made from industrial residue.</h1>
-   <p class="lede">We are an agglomeration technology company. We turn coal fines, coke breeze, mill scale and flue dust into briquettes your blast furnace or DRI kiln can charge. Same furnace. Same process. Lower cost per tonne.</p>
+   <p class="lede">We are an agglomeration technology company. We turn coal fines, coke breeze, mill scale and flue dust into briquettes that DRI kilns, blast furnaces and BOF converters can charge directly. Same furnace. Same process. Lower cost per tonne.</p>
    <div class="ctas">
     <a class="btn solid" href="#contact">Request a plant trial</a>
     <a class="btn line" href="#product">View the specification</a>
@@ -446,6 +502,119 @@ form.cin{display:block}
     <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Monsoon breakage</b>Water uptake in storage and fines in transport erase the value.</div></li>
     <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="#B18F24" stroke-width="1.6"/><path d="M7 7l8 8M15 7l-8 8" stroke="#B18F24" stroke-width="1.6"/></svg><div><b>Binder chosen by habit</b>Binder can be a third of production cost, and nobody tunes it against strength.</div></li>
    </ul>
+  </div>
+ </div>
+</section>
+
+
+<!-- FURNACES -->
+<section id="furnaces" class="s-paper2">
+ <div class="wrap">
+  <h2>Briquettes for three kinds of furnace.</h2>
+  <p class="lede">DRI kilns, blast furnaces and BOF converters each need a different briquette. We design the recipe for the furnace it goes into.</p>
+  <div class="fx" id="fx">
+   <div class="fx-ctrl">
+    <div class="fx-seg" role="group" aria-label="Compare charging">
+     <button type="button" id="fxOff" aria-pressed="true">Loose fines today</button>
+     <button type="button" id="fxOn" aria-pressed="false">With Axiom briquettes</button>
+    </div>
+    <div class="fx-prog" aria-hidden="true"><i id="fxBar"></i></div>
+   </div>
+   <div class="fx-panels">
+    <div class="fx-panel">
+     <h3>DRI and sponge iron kilns</h3>
+     <svg viewBox="0 0 540 220" role="img" aria-label="Animation of residue fines charged to a rotary kiln, loose versus briquetted">
+        <!-- fines pile -->
+        <g fill="#5d544c">
+          <circle cx="50" cy="128" r="4"/><circle cx="60" cy="124" r="4"/><circle cx="70" cy="120" r="4"/><circle cx="80" cy="124" r="4"/><circle cx="90" cy="128" r="4"/>
+          <circle cx="58" cy="132" r="4"/><circle cx="68" cy="130" r="4"/><circle cx="78" cy="131" r="4"/><circle cx="64" cy="114" r="3"/><circle cx="74" cy="112" r="3"/>
+          <circle cx="45" cy="134" r="3"/><circle cx="97" cy="134" r="3"/><circle cx="86" cy="116" r="3"/>
+        </g>
+        <text class="fx-t" x="70" y="156" text-anchor="middle">Residue fines</text>
+        <line x1="104" y1="118" x2="126" y2="118" stroke="#9aa8a1" stroke-width="2"/>
+        <!-- press -->
+        <g class="fx-on"><rect x="128" y="98" width="80" height="40" rx="6" fill="#2E6B4A"/><text class="fx-t fx-w" x="168" y="122" text-anchor="middle">Briquetting</text></g>
+        <g class="fx-off"><rect x="128" y="98" width="80" height="40" rx="6" fill="#e3e8e5"/><text class="fx-t" x="168" y="122" text-anchor="middle">No agglom.</text></g>
+        <!-- conveyor -->
+        <line x1="208" y1="114" x2="248" y2="114" stroke="#9aa8a1" stroke-width="2"/>
+        <g class="fx-on"><rect class="fx-conv" x="210" y="104" width="11" height="8" rx="2" fill="#a14b27"/><rect class="fx-conv" x="210" y="104" width="11" height="8" rx="2" fill="#a14b27" style="animation-delay:-.6s"/></g>
+        <g class="fx-off" fill="#5d544c"><circle class="fx-conv" cx="212" cy="110" r="2.5"/><circle class="fx-conv" cx="214" cy="108" r="2" style="animation-delay:-.4s"/><circle class="fx-conv" cx="211" cy="110" r="2.5" style="animation-delay:-.8s"/></g>
+        <!-- kiln -->
+        <text class="fx-t fx-h" x="375" y="80" text-anchor="middle">Rotary kiln · ~1,000 °C</text>
+        <g transform="rotate(7 375 125)">
+          <rect x="250" y="103" width="250" height="44" rx="20" fill="#2B2724"/>
+          <line class="fx-stripe" x1="262" y1="108" x2="488" y2="108" stroke="#5f686d" stroke-width="2"/>
+          <line class="fx-stripe" x1="262" y1="142" x2="488" y2="142" stroke="#5f686d" stroke-width="2"/>
+          <polygon class="fx-flame" points="497,116 466,125 497,134" fill="#ef9f27"/>
+          <polygon class="fx-flame" points="497,120 478,125 497,130" fill="#fac775" style="animation-delay:-.25s"/>
+          <g class="fx-on">
+            <rect class="fx-kb" x="258" y="130" width="12" height="9" rx="2" style="animation-delay:0s"/>
+            <rect class="fx-kb" x="258" y="131" width="12" height="9" rx="2" style="animation-delay:-1s"/>
+            <rect class="fx-kb" x="258" y="130" width="12" height="9" rx="2" style="animation-delay:-2s"/>
+            <rect class="fx-kb" x="258" y="131" width="12" height="9" rx="2" style="animation-delay:-3s"/>
+            <rect class="fx-kb" x="258" y="130" width="12" height="9" rx="2" style="animation-delay:-4s"/>
+          </g>
+          <g class="fx-off">
+            <rect class="fx-kf" x="258" y="136" width="5" height="4" rx="1" style="animation-delay:0s"/>
+            <rect class="fx-kf" x="258" y="134" width="4" height="4" rx="1" style="animation-delay:-1.7s"/>
+          </g>
+        </g>
+        <!-- dust loss -->
+        <g class="fx-off" fill="#8f7f73">
+          <circle class="fx-dust" cx="252" cy="100" r="4"/><circle class="fx-dust" cx="258" cy="102" r="3" style="animation-delay:-.6s"/><circle class="fx-dust" cx="248" cy="104" r="3.5" style="animation-delay:-1.2s"/>
+          <text class="fx-t" x="206" y="58" style="fill:#A3412A;font-weight:600">dust loss</text>
+        </g>
+        <!-- discharge -->
+        <line x1="499" y1="150" x2="508" y2="166" stroke="#9aa8a1" stroke-width="2"/>
+        <g class="fx-on" fill="#80858a"><rect x="488" y="176" width="12" height="9" rx="2"/><rect x="502" y="176" width="12" height="9" rx="2"/><rect x="516" y="176" width="12" height="9" rx="2"/><rect x="495" y="166" width="12" height="9" rx="2"/><rect x="509" y="166" width="12" height="9" rx="2"/></g>
+        <g class="fx-off" fill="#80858a"><rect x="500" y="178" width="12" height="7" rx="2"/><rect x="514" y="180" width="8" height="5" rx="2"/></g>
+        <text class="fx-t fx-h" x="508" y="204" text-anchor="middle">DRI</text>
+      </svg>
+     <ul class="fx-pts">
+      <li class="fx-off">Kiln dust and fines lost as carry-over</li><li class="fx-off">Unstable bed and accretions</li><li class="fx-off">Fines dumped or sold cheap</li>
+      <li class="fx-on">Kiln dust, mill scale and ore fines go back in as sized feed</li><li class="fx-on">Carbon-composite option reduces from within</li><li class="fx-on">Bonding chosen to limit alkalis that drive accretion</li>
+     </ul>
+    </div>
+    <div class="fx-panel">
+     <h3>BOF converters</h3>
+     <svg viewBox="0 0 540 220" role="img" aria-label="Animation of coolant charged to a BOF converter, purchased ore versus residue briquettes">
+        <defs><clipPath id="fxVessel"><path d="M200 60 L170 100 L160 150 Q160 205 230 205 Q300 205 300 150 L290 100 L260 60 Z"/></clipPath></defs>
+        <!-- residue pile -->
+        <g fill="#5d544c"><circle cx="50" cy="190" r="4"/><circle cx="60" cy="186" r="4"/><circle cx="70" cy="182" r="4"/><circle cx="80" cy="186" r="4"/><circle cx="90" cy="190" r="4"/><circle cx="64" cy="192" r="4"/><circle cx="76" cy="192" r="4"/><circle cx="70" cy="174" r="3"/></g>
+        <text class="fx-t" x="70" y="213" text-anchor="middle">Mill scale, sludge</text>
+        <g class="fx-off"><text class="fx-t" x="70" y="160" text-anchor="middle" style="fill:#A3412A;font-weight:600">to dump</text></g>
+        <g class="fx-on"><path d="M70 168 L70 28 L326 28" fill="none" stroke="#2E6B4A" stroke-width="2" stroke-dasharray="6 5" class="fx-stripe"/><text class="fx-t" x="120" y="20" style="fill:#2E6B4A;font-weight:600">briquetted by Axiom</text></g>
+        <!-- vessel -->
+        <path d="M200 60 L170 100 L160 150 Q160 205 230 205 Q300 205 300 150 L290 100 L260 60 Z" fill="#e9ecea"/>
+        <g clip-path="url(#fxVessel)">
+          <rect x="150" y="140" width="160" height="70" fill="#e8731a"/>
+          <rect x="150" y="140" width="160" height="6" fill="#f5a04a"/>
+          <circle class="fx-bub" cx="205" cy="160" r="3" fill="#fac775"/><circle class="fx-bub" cx="250" cy="170" r="3" fill="#fac775" style="animation-delay:-.7s"/><circle class="fx-bub" cx="228" cy="185" r="2.5" fill="#fac775" style="animation-delay:-.35s"/>
+        </g>
+        <path d="M200 60 L170 100 L160 150 Q160 205 230 205 Q300 205 300 150 L290 100 L260 60 Z" fill="none" stroke="#2B2724" stroke-width="5"/>
+        <rect x="226" y="40" width="8" height="82" rx="2" fill="#5f686d"/>
+        <circle class="fx-flame" cx="230" cy="128" r="6" fill="#fac775"/>
+        <!-- hopper -->
+        <polygon points="330,24 390,24 372,50 348,50" fill="#2B2724"/>
+        <line x1="350" y1="52" x2="264" y2="66" stroke="#9aa8a1" stroke-width="2"/>
+        <g class="fx-off"><text class="fx-t fx-h" x="360" y="15" text-anchor="middle">Purchased coolant</text><rect class="fx-fall" x="346" y="40" width="13" height="10" rx="3" fill="#8a5a3c"/><rect class="fx-fall" x="346" y="40" width="13" height="10" rx="3" fill="#8a5a3c" style="animation-delay:-1.2s"/></g>
+        <g class="fx-on"><text class="fx-t fx-h" x="360" y="15" text-anchor="middle">Own-residue briquettes</text><rect class="fx-fall" x="346" y="40" width="13" height="10" rx="2" fill="#2E6B4A"/><rect class="fx-fall" x="346" y="40" width="13" height="10" rx="2" fill="#2E6B4A" style="animation-delay:-1.2s"/></g>
+        <circle class="fx-splash" cx="232" cy="146" r="9" fill="none" stroke="#fac775" stroke-width="2"/>
+        <circle class="fx-splash" cx="232" cy="146" r="9" fill="none" stroke="#fac775" stroke-width="2" style="animation-delay:-1.2s"/>
+        <!-- thermometer -->
+        <rect x="440" y="58" width="16" height="132" rx="8" fill="#fff" stroke="#9aa8a1"/>
+        <rect class="fx-temp" x="444" y="64" width="8" height="122" rx="4" fill="#e24b4a"/>
+        <line x1="458" y1="110" x2="470" y2="110" stroke="#2E6B4A" stroke-width="2"/>
+        <text class="fx-t" x="474" y="114">target</text>
+        <text class="fx-t" x="448" y="210" text-anchor="middle">Bath temp</text>
+      </svg>
+     <ul class="fx-pts">
+      <li class="fx-off">Coolant ore or scrap bought in</li><li class="fx-off">Mill scale and sludge sent to the dump</li><li class="fx-off">Fe lost with the residue</li>
+      <li class="fx-on">Mill scale and converter-sludge briquettes as coolant</li><li class="fx-on">Fe recovered into steel</li><li class="fx-on">No dumping cost</li>
+     </ul>
+    </div>
+   </div>
+   <p class="fx-bf"><b>Blast furnaces:</b> carbon and Fe briquettes in the burden, as partial substitution for coke, sinter or lump, made from the plant's own coke breeze, flue dust and sludge. <a href="#savings">See the blast furnace savings</a>.</p>
   </div>
  </div>
 </section>
@@ -606,7 +775,7 @@ form.cin{display:block}
    <div><b>Feasibility studies</b>Residue characterisation for plants that want the data first.</div>
    <div><b>Formulation</b>Binder and recipe development for each residue and furnace pair.</div>
    <div><b>Pilot validation</b>Trials run under your operations team's supervision.</div>
-   <div><b>Briquette supply</b>Steady lots from our Chhattisgarh plant, ex-works or delivered.</div>
+   <div><b>Briquette supply</b>Your own residue briquetted to your recipe and sent back, ex-works or delivered.</div>
    <div><b>Licensing</b>Proven recipes and process controls licensed to other sites.</div>
   </div>
  </div>
@@ -643,13 +812,13 @@ form.cin{display:block}
    <h2>Carbon and Fe briquettes, specified for your furnace.</h2>
    <div class="streams">
     <div><b>Carbon carriers</b>Coal fines, coke breeze, char</div>
-    <div><b>Iron carriers</b>Mill scale, flue dust, sludge</div>
+    <div><b>Iron carriers</b>Mill scale, flue dust, sludge, ore fines</div>
    </div>
    <table class="stack">
     <thead><tr><th>Parameter</th><th>Target</th><th>Method</th></tr></thead>
     <tbody id="spec"></tbody>
    </table>
-   <p class="note">We confirm every target against your furnace during the trial protocol. Each lot ships with a QC certificate. Third-party assay on request.</p>
+   <p class="note">Every recipe is tested for cold crushing and drop strength, tumbler and abrasion index, water resistance, and strength after reduction, including the IS 11284 rotary tube test for DRI feed. We confirm each target against your furnace during the trial. Each lot ships with a QC certificate, and third-party assay is available on request.</p>
   </div>
  </div>
 </section>
@@ -735,6 +904,19 @@ form.cin{display:block}
   <h2>Our advisors</h2>
   <p class="lede">The people who guide our technical and commercial decisions.</p>
   <div class="adv" id="advList"></div>
+ </div>
+</section>
+
+
+<!-- FAQ -->
+<section id="faq" class="s-paper">
+ <div class="wrap fq-wrap">
+  <div>
+   <h2>Questions plant teams ask us.</h2>
+   <p class="lede">From plant heads, operations, procurement and EHS. If yours is not here, ask it in the trial request.</p>
+   <div class="fq-chips" role="group" aria-label="Question topics"><button type="button" class="fq-chip" data-c="About us" aria-pressed="true">About us</button><button type="button" class="fq-chip" data-c="Product and quality" aria-pressed="false">Product and quality</button><button type="button" class="fq-chip" data-c="DRI and sponge iron" aria-pressed="false">DRI and sponge iron</button><button type="button" class="fq-chip" data-c="Blast furnace and BOF" aria-pressed="false">Blast furnace and BOF</button><button type="button" class="fq-chip" data-c="Trial and terms" aria-pressed="false">Trial and terms</button><button type="button" class="fq-chip" data-c="ESG and data" aria-pressed="false">ESG and data</button></div>
+  </div>
+  <div class="fq-list" id="fqList"><details class="fq" data-c="About us"><summary>Who is Axiom Green Tech?</summary><p>Axiom Green Tech is the trading name of Axiom Energy Private Limited, Raipur, Chhattisgarh, incubated at NIT Raipur&#x27;s Foundation for Innovation and Entrepreneurship. We turn steel-plant residue into carbon and iron-bearing briquettes that furnaces can charge directly.</p></details><details class="fq" data-c="About us"><summary>What residues can you briquette?</summary><p>Carbon fines (coal fines, coke breeze, char) and iron-bearing fines (mill scale, flue dust, sludge, ore fines). If you have a mixed or unusual residue, send us a sample and we will tell you whether it is workable.</p></details><details class="fq" data-c="About us"><summary>Do you sell briquetting machines?</summary><p>No. We supply finished briquettes, a recipe tailored to your residue and furnace, and the quality control behind it. Proven recipes can also be licensed for use at your own site.</p></details><details class="fq" data-c="Product and quality" hidden><summary>How is your briquette different from a generic briquette?</summary><p>Most suppliers use one fixed recipe for every residue. We characterise your residue, design a formulation for your specific furnace, and test it before supply. Each lot comes with a written operating window and QC protocol.</p></details><details class="fq" data-c="Product and quality" hidden><summary>What binder do you use?</summary><p>A proprietary bonding system chosen for each residue and furnace, selected for the strength needed while keeping added gangue, sulphur and alkalis low. The formulation stays confidential, but we share all the performance and chemistry data you need to qualify the briquette.</p></details><details class="fq" data-c="Product and quality" hidden><summary>Will the briquettes break during handling or transport?</summary><p>They are tested for cold crushing strength, drop strength and tumbler and abrasion index against your handling route: trucks, bunkers, conveyors and transfer points. Acceptance limits are agreed with you before supply.</p></details><details class="fq" data-c="Product and quality" hidden><summary>Will they survive the monsoon and open-yard storage?</summary><p>Water resistance is one of our standard lab tests. We recommend covered storage and first-in, first-out use, and we state the safe storage period in the operating window.</p></details><details class="fq" data-c="Product and quality" hidden><summary>Will they crumble inside the furnace?</summary><p>Hot strength is the most common failure point for briquettes, so we test it specifically: strength through the heat-up zone, and strength and metallisation after reduction, for example the IS 11284 rotary tube test for DRI feed.</p></details><details class="fq" data-c="Product and quality" hidden><summary>What size and shape do you supply?</summary><p>Size is matched to your furnace and charging system, so the briquettes behave like your existing lump or pellet feed. Fines below the agreed cut-off are kept within the specified limit.</p></details><details class="fq" data-c="Product and quality" hidden><summary>Will the briquette change my product chemistry?</summary><p>Each lot&#x27;s chemistry (Fe, C, gangue, S, P, moisture) is declared on the QC certificate. We design the recipe so that your DRI, hot metal or steel stays within specification.</p></details><details class="fq" data-c="Product and quality" hidden><summary>How do I know every lot is consistent?</summary><p>Every lot ships with a QC certificate. Third-party assay is available on request, and you can sample on receipt against the agreed specification.</p></details><details class="fq" data-c="DRI and sponge iron" hidden><summary>How do briquettes help my rotary kiln?</summary><p>Kiln dust, mill scale and ore fines go back into the kiln as sized feed instead of being dumped or sold cheap. You get more Fe units from the same raw material, and fewer fines means a more stable bed and less carry-over.</p></details><details class="fq" data-c="DRI and sponge iron" hidden><summary>Will they cause accretion or ring formation?</summary><p>Briquettes are formulated to limit the alkalis and low-melting impurities that drive accretion. The plant trial includes monitoring of kiln behaviour, with stop conditions agreed in advance.</p></details><details class="fq" data-c="DRI and sponge iron" hidden><summary>Can carbon be built into the briquette?</summary><p>Yes. Carbon-composite briquettes contain their own reductant and reduce from the inside. The carbon level is balanced against strength after reduction, because too much carbon weakens the DRI.</p></details><details class="fq" data-c="DRI and sponge iron" hidden><summary>Can I use carbon briquettes instead of part of my feed coal?</summary><p>Yes. Coal or char fines can be briquetted into a sized reductant. The substitution rate is set during the trial.</p></details><details class="fq" data-c="Blast furnace and BOF" hidden><summary>How do briquettes help in the BOF?</summary><p>Mill scale and converter-sludge briquettes can be used as coolant and as a source of iron units in place of purchased coolant ore or scrap. This recovers Fe that would otherwise go to the dump.</p></details><details class="fq" data-c="Blast furnace and BOF" hidden><summary>Will briquettes affect furnace permeability or flue-gas temperature?</summary><p>Both are monitored daily during the trial. If quality, productivity or flue-gas temperature drifts beyond agreed limits, the trial stops within 24 hours.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>How does a trial work?</summary><p>A trial protocol is signed in advance. Our metallurgist is on site, operation is monitored daily, and the trial stops within 24 hours if quality, productivity or flue-gas temperature deviates. Quality targets are confirmed during the trial.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>What do you need from us to start?</summary><p>Your furnace type, daily output, the residues you generate and their quantities, plus representative samples. We then run characterisation and a feasibility study.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>Who bears the risk if the trial fails?</summary><p>Responsibilities, stop conditions and costs are written into the trial protocol before any material is charged, so both sides know the exit terms in advance.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>Can you briquette our own residue and return it to us?</summary><p>Yes. This closed-loop model is our preferred approach: your residue is characterised, briquetted to your recipe and delivered back to your furnace.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>How is pricing set?</summary><p>Pricing depends on the residue, the recipe, the volume and whether we deliver or you collect ex-works. We quote after feasibility, so the price reflects your actual savings.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>What volumes can you supply?</summary><p>500 t/month at the start, scalable to 3,000 t/month per plant.</p></details><details class="fq" data-c="Trial and terms" hidden><summary>What happens if supply is interrupted?</summary><p>Delivery schedules and buffer stock are agreed in the supply contract. Briquettes are a partial substitute, so your furnace can always fall back to its normal burden.</p></details><details class="fq" data-c="ESG and data" hidden><summary>What is the environmental benefit?</summary><p>Residue is diverted from landfill and dumps, less virgin ore, coke and coal is bought, and fugitive dust from loose fines is reduced. You receive a tCO₂-avoided report.</p></details><details class="fq" data-c="ESG and data" hidden><summary>Does this help our green-steel reporting?</summary><p>Yes. The data supports disclosures under the Carbon Credit Trading Scheme (CCTS) and India&#x27;s Green Steel Taxonomy.</p></details><details class="fq" data-c="ESG and data" hidden><summary>Is our data and residue information kept confidential?</summary><p>Yes. Plant data, residue analysis and trial results are covered by confidentiality terms.</p></details></div>
  </div>
 </section>
 
@@ -1020,5 +1202,24 @@ $("c-send").addEventListener("click",()=>{const t=$("fMsg");if(t){t.value=(t.val
 calc();
 }
 </script>
+
+<script>
+{
+/* furnaces toggle */
+const fx=document.getElementById('fx'),on=document.getElementById('fxOn'),off=document.getElementById('fxOff'),bar=document.getElementById('fxBar');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let auto=!reduce,t0=performance.now(),PER=7000,visible=false;
+const set=v=>{fx.classList.toggle('on',v);on.setAttribute('aria-pressed',v);off.setAttribute('aria-pressed',!v);t0=performance.now();};
+on.addEventListener('click',()=>{auto=false;bar.style.width='0';set(true);});
+off.addEventListener('click',()=>{auto=false;bar.style.width='0';set(false);});
+new IntersectionObserver(es=>{visible=es.some(e=>e.isIntersecting);if(visible)t0=performance.now();}).observe(fx);
+const tick=now=>{if(auto&&visible){const f=(now-t0)/PER;if(f>=1)set(!fx.classList.contains('on'));else bar.style.width=(f*100)+'%';}requestAnimationFrame(tick);};
+if(auto)requestAnimationFrame(tick);
+/* faq filter */
+const chips=[...document.querySelectorAll('.fq-chip')],qs=[...document.querySelectorAll('.fq')];
+chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute('aria-pressed',x===c));qs.forEach(q=>{const m=q.dataset.c===c.dataset.c;q.hidden=!m;if(!m)q.open=false;});}));
+}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is Axiom Green Tech?", "acceptedAnswer": {"@type": "Answer", "text": "Axiom Green Tech is the trading name of Axiom Energy Private Limited, Raipur, Chhattisgarh, incubated at NIT Raipur's Foundation for Innovation and Entrepreneurship. We turn steel-plant residue into carbon and iron-bearing briquettes that furnaces can charge directly."}}, {"@type": "Question", "name": "What residues can you briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Carbon fines (coal fines, coke breeze, char) and iron-bearing fines (mill scale, flue dust, sludge, ore fines). If you have a mixed or unusual residue, send us a sample and we will tell you whether it is workable."}}, {"@type": "Question", "name": "Do you sell briquetting machines?", "acceptedAnswer": {"@type": "Answer", "text": "No. We supply finished briquettes, a recipe tailored to your residue and furnace, and the quality control behind it. Proven recipes can also be licensed for use at your own site."}}, {"@type": "Question", "name": "How is your briquette different from a generic briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Most suppliers use one fixed recipe for every residue. We characterise your residue, design a formulation for your specific furnace, and test it before supply. Each lot comes with a written operating window and QC protocol."}}, {"@type": "Question", "name": "What binder do you use?", "acceptedAnswer": {"@type": "Answer", "text": "A proprietary bonding system chosen for each residue and furnace, selected for the strength needed while keeping added gangue, sulphur and alkalis low. The formulation stays confidential, but we share all the performance and chemistry data you need to qualify the briquette."}}, {"@type": "Question", "name": "Will the briquettes break during handling or transport?", "acceptedAnswer": {"@type": "Answer", "text": "They are tested for cold crushing strength, drop strength and tumbler and abrasion index against your handling route: trucks, bunkers, conveyors and transfer points. Acceptance limits are agreed with you before supply."}}, {"@type": "Question", "name": "Will they survive the monsoon and open-yard storage?", "acceptedAnswer": {"@type": "Answer", "text": "Water resistance is one of our standard lab tests. We recommend covered storage and first-in, first-out use, and we state the safe storage period in the operating window."}}, {"@type": "Question", "name": "Will they crumble inside the furnace?", "acceptedAnswer": {"@type": "Answer", "text": "Hot strength is the most common failure point for briquettes, so we test it specifically: strength through the heat-up zone, and strength and metallisation after reduction, for example the IS 11284 rotary tube test for DRI feed."}}, {"@type": "Question", "name": "What size and shape do you supply?", "acceptedAnswer": {"@type": "Answer", "text": "Size is matched to your furnace and charging system, so the briquettes behave like your existing lump or pellet feed. Fines below the agreed cut-off are kept within the specified limit."}}, {"@type": "Question", "name": "Will the briquette change my product chemistry?", "acceptedAnswer": {"@type": "Answer", "text": "Each lot's chemistry (Fe, C, gangue, S, P, moisture) is declared on the QC certificate. We design the recipe so that your DRI, hot metal or steel stays within specification."}}, {"@type": "Question", "name": "How do I know every lot is consistent?", "acceptedAnswer": {"@type": "Answer", "text": "Every lot ships with a QC certificate. Third-party assay is available on request, and you can sample on receipt against the agreed specification."}}, {"@type": "Question", "name": "How do briquettes help my rotary kiln?", "acceptedAnswer": {"@type": "Answer", "text": "Kiln dust, mill scale and ore fines go back into the kiln as sized feed instead of being dumped or sold cheap. You get more Fe units from the same raw material, and fewer fines means a more stable bed and less carry-over."}}, {"@type": "Question", "name": "Will they cause accretion or ring formation?", "acceptedAnswer": {"@type": "Answer", "text": "Briquettes are formulated to limit the alkalis and low-melting impurities that drive accretion. The plant trial includes monitoring of kiln behaviour, with stop conditions agreed in advance."}}, {"@type": "Question", "name": "Can carbon be built into the briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Carbon-composite briquettes contain their own reductant and reduce from the inside. The carbon level is balanced against strength after reduction, because too much carbon weakens the DRI."}}, {"@type": "Question", "name": "Can I use carbon briquettes instead of part of my feed coal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Coal or char fines can be briquetted into a sized reductant. The substitution rate is set during the trial."}}, {"@type": "Question", "name": "How do briquettes help in the BOF?", "acceptedAnswer": {"@type": "Answer", "text": "Mill scale and converter-sludge briquettes can be used as coolant and as a source of iron units in place of purchased coolant ore or scrap. This recovers Fe that would otherwise go to the dump."}}, {"@type": "Question", "name": "Will briquettes affect furnace permeability or flue-gas temperature?", "acceptedAnswer": {"@type": "Answer", "text": "Both are monitored daily during the trial. If quality, productivity or flue-gas temperature drifts beyond agreed limits, the trial stops within 24 hours."}}, {"@type": "Question", "name": "How does a trial work?", "acceptedAnswer": {"@type": "Answer", "text": "A trial protocol is signed in advance. Our metallurgist is on site, operation is monitored daily, and the trial stops within 24 hours if quality, productivity or flue-gas temperature deviates. Quality targets are confirmed during the trial."}}, {"@type": "Question", "name": "What do you need from us to start?", "acceptedAnswer": {"@type": "Answer", "text": "Your furnace type, daily output, the residues you generate and their quantities, plus representative samples. We then run characterisation and a feasibility study."}}, {"@type": "Question", "name": "Who bears the risk if the trial fails?", "acceptedAnswer": {"@type": "Answer", "text": "Responsibilities, stop conditions and costs are written into the trial protocol before any material is charged, so both sides know the exit terms in advance."}}, {"@type": "Question", "name": "Can you briquette our own residue and return it to us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This closed-loop model is our preferred approach: your residue is characterised, briquetted to your recipe and delivered back to your furnace."}}, {"@type": "Question", "name": "How is pricing set?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on the residue, the recipe, the volume and whether we deliver or you collect ex-works. We quote after feasibility, so the price reflects your actual savings."}}, {"@type": "Question", "name": "What volumes can you supply?", "acceptedAnswer": {"@type": "Answer", "text": "500 t/month at the start, scalable to 3,000 t/month per plant."}}, {"@type": "Question", "name": "What happens if supply is interrupted?", "acceptedAnswer": {"@type": "Answer", "text": "Delivery schedules and buffer stock are agreed in the supply contract. Briquettes are a partial substitute, so your furnace can always fall back to its normal burden."}}, {"@type": "Question", "name": "What is the environmental benefit?", "acceptedAnswer": {"@type": "Answer", "text": "Residue is diverted from landfill and dumps, less virgin ore, coke and coal is bought, and fugitive dust from loose fines is reduced. You receive a tCO₂-avoided report."}}, {"@type": "Question", "name": "Does this help our green-steel reporting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The data supports disclosures under the Carbon Credit Trading Scheme (CCTS) and India's Green Steel Taxonomy."}}, {"@type": "Question", "name": "Is our data and residue information kept confidential?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Plant data, residue analysis and trial results are covered by confidentiality terms."}}]}</script>
 </body>
 </html>
