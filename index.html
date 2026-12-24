@@ -15,7 +15,7 @@
 /*
 VOICE: a materials supplier that talks like a plant metallurgist. Plain, numeric, sure.
 IDEA: the page behaves like a mill test certificate: measured, stamped, signed.
-PICTURE: the gold infinity loop in the hero; a hydraulic press in Process.
+PICTURE: the logo loop in 3D gold in the hero; a scroll scene that turns loose fines into a pressed briquette.
 COLOUR and TYPE: from the logo: paper ground, forest ink, logo green, gold accent; Familjen Grotesk.
 LAYOUT: full-bleed colour bands, one screen each, 1240px grid, 8px spacing scale.
 */
@@ -413,6 +413,108 @@ form.cin{display:block}
  .wk .fill{width:100%}
  .pulse,.pause{display:none}
 }
+
+/* ===== v11: 3D scenes, larger type, softer forms ===== */
+:root{--r:12px;--card:18px}
+h2{font-size:clamp(36px,4.7vw,68px);letter-spacing:-.04em;line-height:1.02;max-width:18ch}
+.btn{border-radius:60px;padding:0 28px}.cbtn{border-radius:60px}
+header{position:fixed;left:0;right:0;transition:background-color 260ms ease,border-color 260ms ease,color 260ms ease;--bb:var(--ink);--bf:var(--paper)}
+header .brand{position:relative}.brand img{transition:opacity 240ms ease}.brand .lg-l{position:absolute;inset:0;opacity:0}
+header.over{background:transparent;border-color:transparent;backdrop-filter:none;color:var(--bone);--bb:var(--gold-l);--bf:var(--ink)}
+header.over .lg-d{opacity:0}header.over .lg-l{opacity:1}
+header.over .menu-btn{border-color:var(--bone);color:var(--bone)}
+nav.main a:focus-visible,header :focus-visible{outline-color:currentColor}
+#top{min-height:100svh;padding:104px 0 var(--s5);background:radial-gradient(90% 80% at 78% 42%,#2b4437 0,#1C2B24 58%,#15211b 100%)}
+#top::before{display:none}
+#heroGL{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 900ms ease}
+#top.gl #heroGL{opacity:1}#top.gl .loop>svg{visibility:hidden}
+.labs{display:none}#top.gl .labs{display:block;position:absolute;inset:0;pointer-events:none}
+.labs span{position:absolute;left:0;top:0;text-align:center;font-size:14.5px;line-height:1.35;color:#C9D2CC;white-space:nowrap}.labs b{display:block;font-size:19px;color:var(--bone);letter-spacing:-.01em}
+#top .wrap{position:relative;z-index:1}#top.gl .loop{position:static;animation:none}#top.gl .loop .pause{right:max(5vw,20px);bottom:-8px}
+.labs span{text-shadow:0 0 14px #1C2B24,0 0 6px #1C2B24}
+#top .hero{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)}
+#top .hero h1{font-size:clamp(42px,5vw,76px);line-height:1;letter-spacing:-.045em}
+#top .facts{border:0;padding:0}#top .ctas{margin-bottom:var(--s4)}
+.hero-in h1{animation:h1in 1000ms var(--ease) both}
+@keyframes h1in{from{clip-path:inset(0 0 100% 0);transform:translateY(28px)}to{clip-path:inset(-5% -5% -12% -5%);transform:none}}
+.pause{display:grid;place-items:center}.pause svg{width:14px;height:14px}
+#problem{padding-top:clamp(96px,14vh,160px)}
+#problem h2{font-size:clamp(46px,8vw,124px);max-width:11ch;letter-spacing:-.055em;line-height:.94;margin-bottom:var(--s5)}
+.lit{font-size:clamp(24px,2.9vw,42px);line-height:1.22;letter-spacing:-.025em;font-weight:500;max-width:26ch;max-width:min(100%,30em);margin:0 0 var(--s6);text-wrap:pretty}
+.lit span{transition:opacity 260ms ease}.lit.js span{opacity:.28}.lit.js span.on{opacity:1}
+.flow{--fp:1;position:relative;margin-bottom:var(--s6)}
+.flow::before,.flow::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:rgba(28,43,36,.16)}
+.flow::after{background:var(--gold);transform:scaleX(var(--fp));transform-origin:left}
+.flow li{border-top-color:transparent;z-index:1}.flow li::before{transition:background-color 240ms ease,transform 300ms var(--ease)}
+.flow li h3{font-size:22px}
+/* process scene */
+#process{display:block;min-height:0;padding:0 0 var(--s6)}
+.pin{position:relative}.pin-in{padding-top:var(--s6);padding-bottom:var(--s5)}
+#procGL,.elabs,.pticks,#process .pause{display:none}
+.psteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3)}
+.pstep p{color:var(--sub);margin:0}.pin-in>h2{margin-bottom:var(--s5)}
+#process.live .pin-track{height:560vh}
+#process.live .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#process.live #procGL{display:block;position:absolute;inset:0;width:100%;height:100%}
+#process.live .elabs{display:block;position:absolute;inset:0;pointer-events:none}
+.elabs span{position:absolute;left:0;top:0;opacity:0;font-weight:600;font-size:15px;white-space:nowrap}
+.elabs .dim{background:var(--ink);color:var(--bone);border-radius:40px;padding:7px 14px;font-variant-numeric:tabular-nums}
+#process.live .pin-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;padding-top:88px;padding-bottom:40px;pointer-events:none}
+#process.live .pin-in h2{font-size:clamp(26px,2.3vw,34px);letter-spacing:-.03em;line-height:1.12;max-width:20ch;margin-bottom:var(--s5);color:var(--sub);font-weight:500}
+#process.live .psteps{display:grid;grid-template-columns:minmax(0,440px);min-height:clamp(200px,30vh,270px)}
+#process.live .pstep{grid-area:1/1;opacity:0;transform:translateY(18px);filter:blur(6px);transition:opacity 260ms ease,transform 420ms var(--ease),filter 300ms ease;visibility:hidden}
+#process.live .pstep.on{opacity:1;transform:none;filter:none;visibility:visible;transition-delay:120ms}
+#process.live .pstep h3{font-size:clamp(46px,6.2vw,96px);letter-spacing:-.055em;line-height:1;margin-bottom:var(--s3)}
+#process.live .pstep p{font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:30ch}
+#process.live .pticks{display:flex;gap:var(--s2);pointer-events:auto;margin-top:var(--s4);max-width:560px}
+.ptick{flex:1;background:none;border:0;padding:12px 0;min-height:44px;text-align:left;font:600 14px 'Familjen Grotesk',sans-serif;color:var(--sub);cursor:pointer;opacity:.75;transition:opacity 200ms ease}
+.ptick.on,.ptick:hover{opacity:1;color:var(--ink)}
+.ptick i{display:block;height:3px;border-radius:3px;background:rgba(28,43,36,.16);overflow:hidden;margin-bottom:8px;position:relative}
+.ptick i::after{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:left}
+#process.live .pause{display:grid;right:max(5vw,20px);bottom:28px;border-color:var(--ink);background:transparent;color:var(--ink)}
+.layers{padding-top:var(--s4);border-top-width:1px}
+/* product */
+.briq-art{aspect-ratio:auto;max-width:none;margin:0 -8% 0 -16%}.prod h2{font-size:clamp(34px,3.5vw,52px);line-height:1.05}
+#top .labs span{will-change:transform}
+.briq-art img{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(#000 70%,transparent 97%),linear-gradient(90deg,transparent 1%,#000 16%,#000 84%,transparent 99%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 70%,transparent 97%),linear-gradient(90deg,transparent 1%,#000 16%,#000 84%,transparent 99%);mask-composite:intersect}
+.streams>div{padding-left:22px;position:relative}.streams>div::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border-radius:50%;background:#2b2826}.streams .k-i::before{background:#8f4427}
+.fx-panel,.wf,.cin,.kpi,.mn,.cp,.cmore details,.ccta{border-radius:var(--card)}
+.fx-panel{transition:transform 300ms var(--ease),box-shadow 300ms ease}
+#savings h2{max-width:14ch}
+.weeks{gap:12px}.wk{border-radius:var(--card);padding:var(--s3) var(--s3) 28px;min-height:132px}.wk span{font-size:19px}
+.metric b{font-size:clamp(60px,8vw,120px);letter-spacing:-.06em;line-height:.9}
+/* band */
+#band{position:relative;overflow:hidden;min-height:min(92svh,860px);justify-content:flex-end;padding:var(--s6) 0;isolation:isolate}
+#band img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;z-index:-2;will-change:transform}
+#band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(13,20,16,.94) 0,rgba(13,20,16,.55) 45%,rgba(13,20,16,.1) 80%)}
+#band .big-line{font-size:clamp(40px,7vw,108px);letter-spacing:-.055em;line-height:.96;max-width:14ch;color:var(--bone)}
+/* company + leadership */
+.co{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-bottom:var(--s6)}.co .lede{margin-bottom:var(--s3)}.co p{color:var(--sub)}.cluster{margin-top:var(--s4)}
+.team-h{font-size:clamp(26px,2.4vw,34px);letter-spacing:-.03em;margin-bottom:var(--s3)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3)}
+.mate{position:relative;aspect-ratio:4/5;border-radius:var(--card);overflow:hidden;background:linear-gradient(160deg,#2f4d3e,#18251f 70%);color:var(--bone);display:flex;flex-direction:column;justify-content:flex-end;padding:var(--s3);isolation:isolate}
+.mate .bg{position:absolute;z-index:-2;width:150%;max-width:none;right:-62%;top:10%;opacity:.9;transition:transform 700ms var(--ease)}
+.mate .face{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;z-index:-2;transition:transform 700ms var(--ease)}
+.mate::after{content:"";position:absolute;inset:35% 0 0;z-index:-1;background:linear-gradient(0deg,rgba(15,24,19,.94) 12%,rgba(15,24,19,.6) 52%,transparent)}
+.mate h4{margin:0 0 6px;font-size:clamp(28px,2.7vw,40px);line-height:1;letter-spacing:-.04em}
+.mate b{font-size:16px;color:var(--gold-l);font-weight:600}.mate p{margin:4px 0 0;font-size:15.5px;color:#D5DDD8;line-height:1.45}
+@media(hover:hover) and (pointer:fine){.mate:hover .bg{transform:translateX(-7%) rotate(-3deg)}.mate:hover .face{transform:scale(1.03)}.fx-panel:hover{transform:translateY(-2px);box-shadow:0 24px 44px -30px rgba(28,43,36,.4)}}
+.adv.one .ph,.adv .ph{border-radius:var(--card)}
+@media(max-width:1080px){header.menu{background:var(--paper);color:var(--ink)}header.menu .lg-d{opacity:1}header.menu .lg-l{opacity:0}header.menu .menu-btn{border-color:var(--ink);color:var(--ink)}nav.main.open{height:calc(100dvh - 72px);overflow:auto;color:var(--ink)}nav.main.open a{font-size:23px;padding:10px 0}header{backdrop-filter:none}header:not(.over){background:var(--paper)}}
+@media(max-width:860px){
+ #top{padding-top:0}#top .hero{grid-template-columns:minmax(0,1fr);gap:0}
+ #top.gl .hero-in{padding-top:43svh}#top .hero h1{font-size:clamp(34px,9.4vw,60px)}#top .hero .lede{font-size:16.5px;line-height:1.5;margin-bottom:var(--s3)}#top.gl .loop{aspect-ratio:auto;height:0;animation:none}#top.gl .loop .pause{bottom:auto;top:calc(43svh - 54px)}
+ #top:not(.gl) .hero-in{padding-top:110px}
+ .labs b{font-size:14px}.labs span{font-size:0;line-height:1.2}
+ #process.live .pin-in{justify-content:flex-end;padding-bottom:28px}
+ #process.live .pin-in h2{position:absolute;top:92px;font-size:20px;margin:0;max-width:24ch}
+ #process.live .psteps{min-height:0;grid-template-columns:minmax(0,1fr)}
+ #process.live .pticks{margin-top:var(--s2);gap:8px;padding-right:58px}.ptick span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .psteps{grid-template-columns:minmax(0,1fr)}.elabs span{font-size:12px}.elabs .dim{padding:5px 10px}
+ .team{grid-template-columns:repeat(2,minmax(0,1fr))}.briq-art{margin:0 -5vw;max-width:none}
+}
+@media(max-width:600px){.team{grid-template-columns:minmax(0,1fr)}.mate{aspect-ratio:1/1}.weeks{grid-template-columns:minmax(0,1fr)}.wk{min-height:0}.flow::before,.flow::after{display:none}.flow li{border-top-color:rgba(28,43,36,.2)}}
+@media(prefers-reduced-motion:reduce){.lit.js span{opacity:1}#band img{transform:none!important}}
 </style>
 </head>
 <body>
@@ -420,13 +522,13 @@ form.cin{display:block}
 
 <header>
  <div class="wrap bar">
-  <a class="brand" href="#top"><img src="logo.png" alt="Axiom Green Tech" width="260" height="64"></a>
+  <a class="brand" href="#top" aria-label="Axiom Green Tech, home"><img class="lg-d" src="logo.png" alt="" width="520" height="120"><img class="lg-l" src="logo-light.png" alt="" width="520" height="120"></a>
   <nav class="main" id="nav" aria-label="Main">
+   <a href="#process">Process</a>
+   <a href="#product">Product</a>
    <a href="#furnaces">Furnaces</a>
    <a href="#savings">Savings</a>
    <a href="#calculator">Calculator</a>
-   <a href="#process">Process</a>
-   <a href="#product">Product</a>
    <a href="#trial">Trial</a>
    <a href="#faq">FAQ</a>
    <a href="#company">Company</a>
@@ -441,6 +543,8 @@ form.cin{display:block}
 
 <!-- HERO -->
 <section id="top" class="s-ink">
+ <canvas id="heroGL" aria-hidden="true"></canvas>
+ <div class="labs" aria-hidden="true"><span id="labA"><b>Plant residue</b>fines, breeze, scale</span><span id="labB"><b>Furnace feed</b>Fe and carbon briquettes</span></div>
  <div class="wrap hero">
   <div class="hero-in">
    <h1>Carbon and iron briquettes for steel furnaces, made from industrial residue.</h1>
@@ -484,8 +588,8 @@ form.cin{display:block}
 <section id="problem" class="s-paper">
  <div class="wrap">
   <h2>Your plant pays for its residue twice.</h2>
-  <p class="lede">Fines, breeze, scale and dust leave as waste. Then the plant buys virgin coal, coke and flux to replace the carbon and iron it just threw out.</p>
-  <ol class="flow">
+  <p class="lit" id="lit">Fines, breeze, scale and dust leave as waste. Then the plant buys virgin coal, coke and flux to replace the carbon and iron it just threw out.</p>
+  <ol class="flow" id="flow">
    <li><h3>Generated</h3><p>Coal fines, coke breeze, char, mill scale, flue dust and sludge build up at every unit.</p></li>
    <li><h3>Classed as waste</h3><p>No characterisation, no application spec, no standard to buy against.</p></li>
    <li><h3>Dumped or sold as scrap</h3><p>It occupies land, risks leaching and carries disposal fees.</p></li>
@@ -506,6 +610,48 @@ form.cin{display:block}
  </div>
 </section>
 
+
+<!-- PROCESS -->
+<section id="process" class="s-paper2">
+ <div class="pin-track"><div class="pin">
+  <canvas id="procGL" role="img" aria-label="Loose residue fines sort into carbon, iron, ash, sulphur and moisture, blend, form a briquette, and are then produced by a hydraulic press"></canvas>
+  <div class="elabs" aria-hidden="true"><span class="elab">Carbon</span><span class="elab">Iron</span><span class="elab">Ash</span><span class="elab">Sulphur</span><span class="elab">Moisture</span><span class="dim">30–60 mm</span><span class="dim">≥ 100 kg/cm²</span><span class="dim">≤ 8% moisture</span></div>
+  <div class="wrap pin-in">
+   <h2>From a residue sample to a recipe your furnace accepts.</h2>
+   <ol class="psteps"><li class="pstep on"><h3>Characterise</h3><p>We test your residue for carbon, iron, ash, sulphur and moisture.</p></li><li class="pstep"><h3>Formulate</h3><p>We design the binder and blend for that residue and that furnace.</p></li><li class="pstep"><h3>Validate</h3><p>Lab briquettes are tested for strength, water resistance and heat, then trialled at your plant.</p></li><li class="pstep"><h3>Specify</h3><p>The proven recipe gets a written operating window and QC protocol.</p></li><li class="pstep"><h3>Supply</h3><p>Our hydraulic press runs to that spec. Every lot is delivered with a QC certificate.</p></li></ol>
+   <div class="pticks" role="group" aria-label="Process steps"><button type="button" class="ptick on"><i></i><span>Characterise</span></button><button type="button" class="ptick"><i></i><span>Formulate</span></button><button type="button" class="ptick"><i></i><span>Validate</span></button><button type="button" class="ptick"><i></i><span>Specify</span></button><button type="button" class="ptick"><i></i><span>Supply</span></button></div>
+  </div>
+  <button class="pause" data-motion aria-label="Pause animation" aria-pressed="false"></button>
+ </div></div>
+ <div class="wrap">
+  <div class="layers">
+   <div><b>Feasibility studies</b>Residue characterisation for plants that want the data first.</div>
+   <div><b>Formulation</b>Binder and recipe development for each residue and furnace pair.</div>
+   <div><b>Pilot validation</b>Trials run under your operations team's supervision.</div>
+   <div><b>Briquette supply</b>Your own residue briquetted to your recipe and sent back, ex-works or delivered.</div>
+   <div><b>Licensing</b>Proven recipes and process controls licensed to other sites.</div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUCT -->
+<section id="product" class="s-paper">
+ <div class="wrap prod">
+  <div class="briq-art"><img src="briquettes.webp" width="1400" height="1120" loading="lazy" alt="Render of a pile of short cylindrical briquettes, black carbon grades and rust-brown iron-bearing grades"></div>
+  <div>
+   <h2>Carbon and Fe briquettes, specified for your furnace.</h2>
+   <div class="streams">
+    <div class="k-c"><b>Carbon carriers</b>Coal fines, coke breeze, char</div>
+    <div class="k-i"><b>Iron carriers</b>Mill scale, flue dust, sludge, ore fines</div>
+   </div>
+   <table class="stack">
+    <thead><tr><th>Parameter</th><th>Target</th><th>Method</th></tr></thead>
+    <tbody id="spec"></tbody>
+   </table>
+   <p class="note">Every recipe is tested for cold crushing and drop strength, tumbler and abrasion index, water resistance, and strength after reduction, including the IS 11284 rotary tube test for DRI feed. We confirm each target against your furnace during the trial. Each lot ships with a QC certificate, and third-party assay is available on request.</p>
+  </div>
+ </div>
+</section>
 
 <!-- FURNACES -->
 <section id="furnaces" class="s-paper2">
@@ -620,10 +766,10 @@ form.cin{display:block}
 </section>
 
 <!-- SAVINGS -->
-<section id="savings" class="s-paper2">
+<section id="savings" class="s-green">
  <div class="wrap sav">
   <div>
-   <h2>₹1.7 to 7.4 crore a year back on a 2,000 t/day plant.</h2>
+   <h2>₹1.7 to 7.4 crore a year back on a 2,000 t/day plant.</h2>
    <p class="lede">At 5% substitution, the briquettes displace lump ore, nut coke, injected coal and coke. The displaced materials are worth more than the briquettes that replace them. How much you keep depends on the briquette price.</p>
    <div class="stats">
     <div><b class="num">₹33–147 / t</b><span>lower hot metal cost</span></div>
@@ -702,127 +848,6 @@ form.cin{display:block}
  </div>
 </section>
 
-<!-- PROCESS -->
-<section id="process" class="s-green">
- <div class="wrap">
-  <div class="proc-top">
-   <div>
-    <h2>From a residue sample to a recipe your furnace accepts.</h2>
-    <p class="lede">Every briquette starts as a sample from your plant. We work out what it can carry, then build the recipe around your furnace. The hydraulic press comes last, once the recipe is proven.</p>
-   </div>
-   <div class="press" id="press">
-   <svg viewBox="0 0 560 520" role="img" aria-labelledby="pressT">
-    <title id="pressT">A hydraulic press compacting residue fines in a mould, with finished briquettes riding out on a conveyor</title>
-    <defs>
-     <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2724"/><stop offset="1" stop-color="#131211"/></linearGradient>
-     <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A534E"/><stop offset=".45" stop-color="#8C837C"/><stop offset="1" stop-color="#3A3532"/></linearGradient>
-     <linearGradient id="bq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3532"/><stop offset=".55" stop-color="#1D1A18"/><stop offset="1" stop-color="#0E0D0C"/></linearGradient>
-     <g id="brq"><rect x="-19" y="-12" width="38" height="24" rx="12" fill="url(#bq)"/><rect x="-13" y="-8" width="20" height="5" rx="2.5" fill="#6B625C" opacity=".55"/><rect x="-19" y="-12" width="38" height="24" rx="12" fill="none" stroke="#B18F24" stroke-opacity=".6"/></g>
-    </defs>
-    <ellipse cx="300" cy="470" rx="250" ry="18" fill="#1C2B24" opacity=".18"/>
-    <path d="M40 150h112l-32 60H72z" fill="url(#steel)"/>
-    <path d="M40 150h112" stroke="#6B625C" stroke-width="3"/>
-    <path d="M56 160h80l-6 12H62z" fill="#2E6B4A"/>
-    <path d="M84 210h22l136 80-10 10z" fill="#2B2724"/>
-    <g fill="#B9AFA8"><circle class="fine2" cx="98" cy="214" r="2.2" style="animation-delay:0.00s"/><circle class="fine2" cx="101" cy="217" r="2.8" style="animation-delay:0.22s"/><circle class="fine2" cx="104" cy="214" r="3.4" style="animation-delay:0.44s"/><circle class="fine2" cx="107" cy="217" r="2.2" style="animation-delay:0.66s"/><circle class="fine2" cx="110" cy="214" r="2.8" style="animation-delay:0.88s"/><circle class="fine2" cx="113" cy="217" r="3.4" style="animation-delay:1.10s"/><circle class="fine2" cx="116" cy="214" r="2.2" style="animation-delay:1.32s"/></g>
-    <rect x="446" y="112" width="84" height="64" rx="6" fill="url(#steel)"/>
-    <circle cx="470" cy="144" r="11" fill="#1C2B24" stroke="#ECD87F" stroke-width="2"/>
-    <path d="M470 144 l6 -6" stroke="#ECD87F" stroke-width="2"/>
-    <rect x="490" y="128" width="28" height="8" rx="2" fill="#2E6B4A"/><rect x="490" y="144" width="28" height="8" rx="2" fill="#B18F24"/>
-    <path d="M315 104 C370 104 400 140 446 140" fill="none" stroke="#B18F24" stroke-width="5" stroke-linecap="round"/>
-    <path d="M315 122 C365 122 395 158 446 158" fill="none" stroke="#2E6B4A" stroke-width="5" stroke-linecap="round"/>
-    <rect x="150" y="70" width="22" height="292" fill="url(#steel)"/>
-    <rect x="388" y="70" width="22" height="292" fill="url(#steel)"/>
-    <rect x="130" y="40" width="300" height="46" rx="6" fill="url(#steel)"/>
-    <rect x="130" y="40" width="300" height="46" rx="6" fill="none" stroke="#6B625C" stroke-opacity=".5"/>
-    <rect x="245" y="86" width="70" height="66" rx="4" fill="url(#metal)"/>
-    <rect x="245" y="86" width="70" height="8" fill="#2B2724" opacity=".5"/>
-    <g class="ram">
-     <rect x="271" y="140" width="18" height="70" fill="#A39A93"/>
-     <rect x="215" y="206" width="130" height="22" rx="3" fill="url(#metal)"/>
-     <rect x="240" y="228" width="80" height="10" fill="#4A4440"/>
-    </g>
-    <rect x="205" y="292" width="150" height="46" rx="4" fill="url(#steel)"/>
-    <rect x="238" y="292" width="84" height="16" fill="#0C0B0A"/>
-    <rect x="130" y="338" width="300" height="24" rx="4" fill="url(#steel)"/>
-    <path d="M354 318 L366 312 L412 404 L398 410 Z" fill="#2B2724"/>
-    <rect x="360" y="414" width="196" height="18" rx="9" fill="#131211"/>
-    <line x1="368" y1="414" x2="548" y2="414" stroke="#6B625C" stroke-width="3" stroke-dasharray="12 12" class="belt"/>
-    <g fill="#2B2724"><circle cx="378" cy="423" r="6"/><circle cx="462" cy="423" r="6"/><circle cx="540" cy="423" r="6"/></g>
-    <rect x="384" y="432" width="10" height="34" fill="#131211"/><rect x="520" y="432" width="10" height="34" fill="#131211"/>
-    <use href="#brq" class="hbriq" x="368" y="318" style="animation-delay:1.44s"/>
-    <use href="#brq" class="hbriq" x="368" y="318" style="animation-delay:3.84s"/>
-    <g font-family="'Familjen Grotesk',sans-serif" font-size="15" fill="currentColor">
-     <text x="40" y="138">Residue fines</text>
-     <text x="446" y="100">Hydraulic press</text>
-     <text x="440" y="384">Briquettes</text>
-    </g>
-   </svg>
-   <button class="pause" id="pauseBtn" aria-label="Pause animation" aria-pressed="false">
-    <svg viewBox="0 0 16 16" aria-hidden="true" id="pauseIco"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
-   </button>
-  </div>
-  </div>
-  <div class="steps">
-   <div class="rail" aria-hidden="true"><span class="pulse"></span></div>
-   <div class="step"><div class="dot">1</div><h3>Characterise</h3><p>We test your residue for carbon, iron, ash, sulphur and moisture.</p></div>
-   <div class="step"><div class="dot">2</div><h3>Formulate</h3><p>We design the binder and blend for that residue and that furnace.</p></div>
-   <div class="step"><div class="dot">3</div><h3>Validate</h3><p>Lab briquettes are tested for strength, water resistance and heat, then trialled at your plant.</p></div>
-   <div class="step"><div class="dot">4</div><h3>Specify</h3><p>The proven recipe gets a written operating window and QC protocol.</p></div>
-   <div class="step"><div class="dot">5</div><h3>Supply</h3><p>We produce to spec and deliver with a QC certificate on every lot.</p></div>
-  </div>
-  <div class="layers">
-   <div><b>Feasibility studies</b>Residue characterisation for plants that want the data first.</div>
-   <div><b>Formulation</b>Binder and recipe development for each residue and furnace pair.</div>
-   <div><b>Pilot validation</b>Trials run under your operations team's supervision.</div>
-   <div><b>Briquette supply</b>Your own residue briquetted to your recipe and sent back, ex-works or delivered.</div>
-   <div><b>Licensing</b>Proven recipes and process controls licensed to other sites.</div>
-  </div>
- </div>
-</section>
-
-<!-- PRODUCT -->
-<section id="product" class="s-paper">
- <div class="wrap prod">
-  <div class="briq-art">
-   <svg viewBox="50 140 440 380" role="img" aria-labelledby="bqT">
-    <title id="bqT">A stack of pillow-shaped carbon and iron briquettes</title>
-    <defs>
-     <radialGradient id="bqR" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#5A524D"/><stop offset=".45" stop-color="#2A2623"/><stop offset="1" stop-color="#0D0C0B"/></radialGradient>
-     <radialGradient id="bqF" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#7A4A3C"/><stop offset=".5" stop-color="#3B231C"/><stop offset="1" stop-color="#140C0A"/></radialGradient>
-     <g id="pil"><ellipse cx="0" cy="0" rx="74" ry="46"/><ellipse cx="-20" cy="-16" rx="32" ry="10" fill="#fff" opacity=".1"/></g>
-    </defs>
-    <ellipse cx="260" cy="452" rx="220" ry="26" fill="#1C2B24" opacity=".1"/>
-    <use href="#pil" x="150" y="400" fill="url(#bqR)"/>
-    <use href="#pil" x="300" y="408" fill="url(#bqF)"/>
-    <use href="#pil" x="410" y="392" fill="url(#bqR)"/>
-    <use href="#pil" x="226" y="336" fill="url(#bqF)"/>
-    <use href="#pil" x="364" y="330" fill="url(#bqR)"/>
-    <use href="#pil" x="292" y="266" fill="url(#bqR)"/>
-    <use href="#pil" x="160" y="290" fill="url(#bqR)" transform="rotate(-8 160 290)"/>
-    <g font-family="'Familjen Grotesk',sans-serif" font-size="15" fill="#1C2B24">
-     <text x="300" y="168">Carbon briquette</text>
-     <line x1="300" y1="176" x2="296" y2="224" stroke="#1C2B24"/>
-     <text x="300" y="500">Fe-bearing briquette</text>
-     <line x1="320" y1="486" x2="305" y2="452" stroke="#1C2B24"/>
-    </g>
-   </svg>
-  </div>
-  <div>
-   <h2>Carbon and Fe briquettes, specified for your furnace.</h2>
-   <div class="streams">
-    <div><b>Carbon carriers</b>Coal fines, coke breeze, char</div>
-    <div><b>Iron carriers</b>Mill scale, flue dust, sludge, ore fines</div>
-   </div>
-   <table class="stack">
-    <thead><tr><th>Parameter</th><th>Target</th><th>Method</th></tr></thead>
-    <tbody id="spec"></tbody>
-   </table>
-   <p class="note">Every recipe is tested for cold crushing and drop strength, tumbler and abrasion index, water resistance, and strength after reduction, including the IS 11284 rotary tube test for DRI feed. We confirm each target against your furnace during the trial. Each lot ships with a QC certificate, and third-party assay is available on request.</p>
-  </div>
- </div>
-</section>
-
 <!-- TRIAL -->
 <section id="trial" class="s-ink">
  <div class="wrap">
@@ -856,7 +881,7 @@ form.cin{display:block}
 </section>
 
 <!-- COMPLIANCE -->
-<section id="compliance" class="s-green">
+<section id="compliance" class="s-paper2">
  <div class="wrap">
   <h2>Numbers your ESG team can file.</h2>
   <p class="lede">Every tonne of coke and injected coal displaced lowers your GHG intensity. We measure it during the trial and hand it over in a form your sustainability team can use.</p>
@@ -873,30 +898,28 @@ form.cin{display:block}
  </div>
 </section>
 
+<!-- BAND -->
+<section id="band" class="s-ink">
+ <img src="briquettes-wide.webp" alt="" width="1920" height="900" loading="lazy" id="bandImg">
+ <div class="wrap"><p class="big-line">India keeps the resource. The world licenses the method.</p></div>
+</section>
+
 <!-- COMPANY -->
 <section id="company" class="s-paper">
- <div class="wrap co">
-  <div>
+ <div class="wrap">
+  <div class="co">
    <h2>Built in Chhattisgarh, for the world.</h2>
-   <p class="lede">Axiom Green Tech is an agglomeration technology company and the trading name of Axiom Energy Private Limited. We develop the formulations, test protocols and process designs that turn industrial residue into briquettes, agglomerates and engineered feedstock. We supply from our own plant, planned for Raipur, and build every proven method to be licensed to plants in India and abroad. We are incubated at NIT Raipur's Foundation for Innovation and Entrepreneurship.</p>
+   <div><p class="lede">Axiom Green Tech is an agglomeration technology company and the trading name of Axiom Energy Private Limited. We develop the formulations, test protocols and process designs that turn industrial residue into briquettes, agglomerates and engineered feedstock. We supply from our own plant, planned for Raipur, and build every proven method to be licensed to plants in India and abroad. We are incubated at NIT Raipur's Foundation for Innovation and Entrepreneurship.</p>
+   <p>We serve DRI, sponge iron, induction furnace and blast furnace operators. Plant heads, procurement and EHS teams all get the data they need before a single briquette is charged.</p>
    <div class="cluster">
     <h3>Where we start</h3>
     <ul><li>Siltara</li><li>Urla</li><li>Borjhara</li><li>Raigarh</li><li>Bhilai</li></ul>
-   </div>
+   </div></div>
   </div>
-  <div>
-   <h3>Leadership</h3>
-   <div class="people">
-    <div class="person"><b>Shishir Ranjan</b><span>Managing Director. Leads the plant and its operations.</span></div>
-    <div class="person"><b>Sameer Ranjan</b><span>Global Expansion and Investments.</span></div>
-    <div class="person"><b>Bhupender Singh</b><span>Chief Business Officer. Leads go-to-market and customer partnerships.</span></div>
-   </div>
-   <p class="big-line">India keeps the resource. The world licenses the method.</p>
-   <p class="note" style="margin-top:var(--s3)">We serve DRI, sponge iron, induction furnace and blast furnace operators. Plant heads, procurement and EHS teams all get the data they need before a single briquette is charged.</p>
-  </div>
+  <h3 class="team-h">Leadership</h3>
+  <div class="team" id="team"></div>
  </div>
 </section>
-
 
 <!-- ADVISORS -->
 <section id="advisors" class="s-paper2" hidden>
@@ -1027,23 +1050,36 @@ const wfObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){wf.cl
 wfObs.observe(wf);
 
 
-/* hero loop */
-const lsv=document.getElementById('loopSvg'),lp=document.getElementById('loopPause'),lpI=lp.innerHTML;
-const pauseLoop=p=>{if(p){lsv.pauseAnimations();document.getElementById('loop').classList.add('paused');}else{lsv.unpauseAnimations();document.getElementById('loop').classList.remove('paused');}lp.setAttribute('aria-pressed',p);lp.setAttribute('aria-label',p?'Play animation':'Pause animation');lp.innerHTML=p?'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>':lpI;};
-lp.addEventListener('click',()=>pauseLoop(lp.getAttribute('aria-pressed')!=='true'));
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){lsv.setCurrentTime(2);pauseLoop(true);}
+/* motion control: one switch for every looping scene */
+const PAUSE='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>',PLAY='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>';
+const lsv=document.getElementById('loopSvg'),mBtns=[document.getElementById('loopPause'),...document.querySelectorAll('[data-motion]')];
+const setMotion=on=>{on?lsv.unpauseAnimations():lsv.pauseAnimations();document.getElementById('loop').classList.toggle('paused',!on);if(window.axiomMotion)window.axiomMotion(on);mBtns.forEach(b=>{b.innerHTML=on?PAUSE:PLAY;b.setAttribute('aria-pressed',!on);b.setAttribute('aria-label',on?'Pause animation':'Play animation');});};
+let moving=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+mBtns.forEach(b=>b.addEventListener('click',()=>{moving=!moving;setMotion(moving);}));
+if(!moving)lsv.setCurrentTime(2);setMotion(moving);
 
-/* pause press */
-const press=document.getElementById('press'),pb=document.getElementById('pauseBtn'),ico=document.getElementById('pauseIco');
-pb.addEventListener('click',()=>{
- const p=press.classList.toggle('paused');
- pb.setAttribute('aria-pressed',p);pb.setAttribute('aria-label',p?'Play animation':'Pause animation');
- ico.innerHTML=p?'<path d="M4 2.5v11l9-5.5z" fill="currentColor"/>':'<rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/>';
-});
+/* leadership: put a file name such as 'shishir.jpg' in img to show a portrait */
+const TEAM=[
+ {name:'Shishir Ranjan',role:'Managing Director',line:'Leads the plant and its operations.',img:''},
+ {name:'Sameer Ranjan',role:'Global Expansion and Investments',line:'',img:''},
+ {name:'Bhupender Singh',role:'Chief Business Officer',line:'Leads go-to-market and customer partnerships.',img:''}];
+document.getElementById('team').innerHTML=TEAM.map(m=>`<article class="mate">${m.img?`<img class="face" src="${esc(m.img)}" alt="Portrait of ${esc(m.name)}" loading="lazy">`:'<img class="bg" src="mark-lg.webp" alt="" loading="lazy">'}<h4>${esc(m.name)}</h4><b>${esc(m.role)}</b>${m.line?`<p>${esc(m.line)}</p>`:''}</article>`).join('');
+
+/* scroll-linked moments */
+const hd=document.querySelector('header'),topS=document.getElementById('top'),lit=document.getElementById('lit'),flow=document.getElementById('flow'),band=document.getElementById('band'),bandImg=document.getElementById('bandImg');
+lit.innerHTML=lit.textContent.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ');lit.classList.add('js');const words=[...lit.children];
+let queued=false;const c01=x=>Math.min(1,Math.max(0,x));
+const onScroll=()=>{queued=false;const H=innerHeight;
+ hd.classList.toggle('over',topS.getBoundingClientRect().bottom>72);
+ let r=lit.getBoundingClientRect();const n=moving?c01((H*.88-r.top)/(H*.42+r.height*.6))*words.length:words.length;words.forEach((w,i)=>w.classList.toggle('on',i<n));
+ r=flow.getBoundingClientRect();flow.style.setProperty('--fp',moving?c01((H*.9-r.top)/(H*.5)):1);
+ r=band.getBoundingClientRect();if(moving&&r.bottom>0&&r.top<H)bandImg.style.transform=`translateY(${((r.top+r.height/2-H/2)/H*-6).toFixed(2)}%)`;
+};
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(onScroll);}},{passive:true});addEventListener('resize',onScroll);onScroll();
 
 /* menu */
 const mb=document.getElementById('menuBtn'),nav=document.getElementById('nav');
-const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':'';};
+const setMenu=o=>{nav.classList.toggle('open',o);hd.classList.toggle('menu',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':'';};
 mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
 nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus();}});
@@ -1221,5 +1257,6 @@ chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute
 }
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is Axiom Green Tech?", "acceptedAnswer": {"@type": "Answer", "text": "Axiom Green Tech is the trading name of Axiom Energy Private Limited, Raipur, Chhattisgarh, incubated at NIT Raipur's Foundation for Innovation and Entrepreneurship. We turn steel-plant residue into carbon and iron-bearing briquettes that furnaces can charge directly."}}, {"@type": "Question", "name": "What residues can you briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Carbon fines (coal fines, coke breeze, char) and iron-bearing fines (mill scale, flue dust, sludge, ore fines). If you have a mixed or unusual residue, send us a sample and we will tell you whether it is workable."}}, {"@type": "Question", "name": "Do you sell briquetting machines?", "acceptedAnswer": {"@type": "Answer", "text": "No. We supply finished briquettes, a recipe tailored to your residue and furnace, and the quality control behind it. Proven recipes can also be licensed for use at your own site."}}, {"@type": "Question", "name": "How is your briquette different from a generic briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Most suppliers use one fixed recipe for every residue. We characterise your residue, design a formulation for your specific furnace, and test it before supply. Each lot comes with a written operating window and QC protocol."}}, {"@type": "Question", "name": "What binder do you use?", "acceptedAnswer": {"@type": "Answer", "text": "A proprietary bonding system chosen for each residue and furnace, selected for the strength needed while keeping added gangue, sulphur and alkalis low. The formulation stays confidential, but we share all the performance and chemistry data you need to qualify the briquette."}}, {"@type": "Question", "name": "Will the briquettes break during handling or transport?", "acceptedAnswer": {"@type": "Answer", "text": "They are tested for cold crushing strength, drop strength and tumbler and abrasion index against your handling route: trucks, bunkers, conveyors and transfer points. Acceptance limits are agreed with you before supply."}}, {"@type": "Question", "name": "Will they survive the monsoon and open-yard storage?", "acceptedAnswer": {"@type": "Answer", "text": "Water resistance is one of our standard lab tests. We recommend covered storage and first-in, first-out use, and we state the safe storage period in the operating window."}}, {"@type": "Question", "name": "Will they crumble inside the furnace?", "acceptedAnswer": {"@type": "Answer", "text": "Hot strength is the most common failure point for briquettes, so we test it specifically: strength through the heat-up zone, and strength and metallisation after reduction, for example the IS 11284 rotary tube test for DRI feed."}}, {"@type": "Question", "name": "What size and shape do you supply?", "acceptedAnswer": {"@type": "Answer", "text": "Size is matched to your furnace and charging system, so the briquettes behave like your existing lump or pellet feed. Fines below the agreed cut-off are kept within the specified limit."}}, {"@type": "Question", "name": "Will the briquette change my product chemistry?", "acceptedAnswer": {"@type": "Answer", "text": "Each lot's chemistry (Fe, C, gangue, S, P, moisture) is declared on the QC certificate. We design the recipe so that your DRI, hot metal or steel stays within specification."}}, {"@type": "Question", "name": "How do I know every lot is consistent?", "acceptedAnswer": {"@type": "Answer", "text": "Every lot ships with a QC certificate. Third-party assay is available on request, and you can sample on receipt against the agreed specification."}}, {"@type": "Question", "name": "How do briquettes help my rotary kiln?", "acceptedAnswer": {"@type": "Answer", "text": "Kiln dust, mill scale and ore fines go back into the kiln as sized feed instead of being dumped or sold cheap. You get more Fe units from the same raw material, and fewer fines means a more stable bed and less carry-over."}}, {"@type": "Question", "name": "Will they cause accretion or ring formation?", "acceptedAnswer": {"@type": "Answer", "text": "Briquettes are formulated to limit the alkalis and low-melting impurities that drive accretion. The plant trial includes monitoring of kiln behaviour, with stop conditions agreed in advance."}}, {"@type": "Question", "name": "Can carbon be built into the briquette?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Carbon-composite briquettes contain their own reductant and reduce from the inside. The carbon level is balanced against strength after reduction, because too much carbon weakens the DRI."}}, {"@type": "Question", "name": "Can I use carbon briquettes instead of part of my feed coal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Coal or char fines can be briquetted into a sized reductant. The substitution rate is set during the trial."}}, {"@type": "Question", "name": "How do briquettes help in the BOF?", "acceptedAnswer": {"@type": "Answer", "text": "Mill scale and converter-sludge briquettes can be used as coolant and as a source of iron units in place of purchased coolant ore or scrap. This recovers Fe that would otherwise go to the dump."}}, {"@type": "Question", "name": "Will briquettes affect furnace permeability or flue-gas temperature?", "acceptedAnswer": {"@type": "Answer", "text": "Both are monitored daily during the trial. If quality, productivity or flue-gas temperature drifts beyond agreed limits, the trial stops within 24 hours."}}, {"@type": "Question", "name": "How does a trial work?", "acceptedAnswer": {"@type": "Answer", "text": "A trial protocol is signed in advance. Our metallurgist is on site, operation is monitored daily, and the trial stops within 24 hours if quality, productivity or flue-gas temperature deviates. Quality targets are confirmed during the trial."}}, {"@type": "Question", "name": "What do you need from us to start?", "acceptedAnswer": {"@type": "Answer", "text": "Your furnace type, daily output, the residues you generate and their quantities, plus representative samples. We then run characterisation and a feasibility study."}}, {"@type": "Question", "name": "Who bears the risk if the trial fails?", "acceptedAnswer": {"@type": "Answer", "text": "Responsibilities, stop conditions and costs are written into the trial protocol before any material is charged, so both sides know the exit terms in advance."}}, {"@type": "Question", "name": "Can you briquette our own residue and return it to us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This closed-loop model is our preferred approach: your residue is characterised, briquetted to your recipe and delivered back to your furnace."}}, {"@type": "Question", "name": "How is pricing set?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on the residue, the recipe, the volume and whether we deliver or you collect ex-works. We quote after feasibility, so the price reflects your actual savings."}}, {"@type": "Question", "name": "What volumes can you supply?", "acceptedAnswer": {"@type": "Answer", "text": "500 t/month at the start, scalable to 3,000 t/month per plant."}}, {"@type": "Question", "name": "What happens if supply is interrupted?", "acceptedAnswer": {"@type": "Answer", "text": "Delivery schedules and buffer stock are agreed in the supply contract. Briquettes are a partial substitute, so your furnace can always fall back to its normal burden."}}, {"@type": "Question", "name": "What is the environmental benefit?", "acceptedAnswer": {"@type": "Answer", "text": "Residue is diverted from landfill and dumps, less virgin ore, coke and coal is bought, and fugitive dust from loose fines is reduced. You receive a tCO₂-avoided report."}}, {"@type": "Question", "name": "Does this help our green-steel reporting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The data supports disclosures under the Carbon Credit Trading Scheme (CCTS) and India's Green Steel Taxonomy."}}, {"@type": "Question", "name": "Is our data and residue information kept confidential?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Plant data, residue analysis and trial results are covered by confidentiality terms."}}]}</script>
+<script src="scene.min.js" defer></script>
 </body>
 </html>
